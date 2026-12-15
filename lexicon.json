@@ -5788,6 +5788,605 @@
     ]
    ],
    "tip": "In job ads, flexibility often means flexible hours or remote work."
+  },
+  "dairy": {
+   "pos": "noun / adjective",
+   "co": [
+    "dairy products",
+    "dairy-free",
+    "cut down on dairy",
+    "no dairy, please"
+   ],
+   "fam": [
+    [
+     "dairy farm",
+     "noun",
+     "молочная ферма"
+    ]
+   ],
+   "nu": "Dairy /ˈdeəri/ = milk and everything made from milk: cheese, yoghurt, butter, cream. Don’t mix it up with diary /ˈdaɪəri/.",
+   "syn": [
+    [
+     "milk products",
+     "the same, more general",
+     "молочные продукты"
+    ],
+    [
+     "diary",
+     "a notebook for every day – different word!",
+     "дневник"
+    ]
+   ],
+   "tip": "Say it like “DAIR-y”, like hair: /ˈdeəri/."
+  },
+  "diary": {
+   "pos": "noun",
+   "co": [
+    "a food diary",
+    "keep a diary",
+    "write it in your diary"
+   ],
+   "fam": [
+    [
+     "diarist",
+     "noun",
+     "автор дневника"
+    ]
+   ],
+   "nu": "A diary /ˈdaɪəri/ is a notebook where you write what happens every day. A food diary = what you eat every day.",
+   "syn": [
+    [
+     "journal",
+     "a diary with longer thoughts",
+     "журнал, дневник"
+    ],
+    [
+     "dairy",
+     "milk products – different word!",
+     "молочное"
+    ]
+   ],
+   "tip": "Two syllables you can hear: DI-a-ry, like “dial”."
+  },
+  "café": {
+   "pos": "noun",
+   "co": [
+    "the café round the corner",
+    "a café with a terrace",
+    "meet at a café"
+   ],
+   "fam": [
+    [
+     "coffee",
+     "noun",
+     "кофе (напиток)"
+    ],
+    [
+     "cafeteria",
+     "noun",
+     "столовая"
+    ]
+   ],
+   "nu": "A café /ˈkæfeɪ/ is a place where you drink coffee and eat light food. Coffee /ˈkɒfi/ is the drink.",
+   "syn": [
+    [
+     "coffee shop",
+     "a place that mainly sells coffee",
+     "кофейня"
+    ],
+    [
+     "coffee",
+     "the drink – different word",
+     "кофе"
+    ]
+   ],
+   "tip": "Stress on the first part: CA-fé, and the end sounds like “ay”."
+  },
+  "coffee": {
+   "pos": "noun",
+   "co": [
+    "a cup of coffee",
+    "black coffee",
+    "coffee with oat milk",
+    "grab a coffee"
+   ],
+   "fam": [
+    [
+     "coffee cup",
+     "noun",
+     "кофейная чашка"
+    ],
+    [
+     "café",
+     "noun",
+     "кафе"
+    ]
+   ],
+   "nu": "Coffee /ˈkɒfi/ is the drink. The place is a café.",
+   "syn": [
+    [
+     "espresso / cappuccino",
+     "types of coffee",
+     "эспрессо / капучино"
+    ]
+   ],
+   "tip": "a cup of coffee (with coffee in it) ≠ a coffee cup (a cup for coffee)."
+  },
+  "sourdough": {
+   "pos": "noun / adjective",
+   "co": [
+    "sourdough bread",
+    "a sourdough loaf",
+    "a sourdough bakery",
+    "make your own sourdough"
+   ],
+   "fam": [
+    [
+     "sour",
+     "adjective",
+     "кислый"
+    ],
+    [
+     "dough",
+     "noun",
+     "тесто"
+    ]
+   ],
+   "nu": "Sourdough /ˈsaʊədəʊ/ is bread made with natural yeast from flour and water. It tastes a little sour.",
+   "syn": [
+    [
+     "whole grain bread",
+     "bread made with the whole seed",
+     "цельнозерновой хлеб"
+    ],
+    [
+     "white bread",
+     "bread from white flour",
+     "белый хлеб"
+    ]
+   ],
+   "tip": "dough rhymes with “go”: SOUR-dough /ˈsaʊədəʊ/."
+  },
+  "day off": {
+   "pos": "noun",
+   "co": [
+    "have a day off",
+    "take a day off",
+    "my day off",
+    "two days off in a row"
+   ],
+   "fam": [
+    [
+     "off",
+     "adverb",
+     "не на работе"
+    ],
+    [
+     "time off",
+     "noun",
+     "отгул, отпуск"
+    ]
+   ],
+   "nu": "A day off = a day when you don’t work. Plural: days off (not day offs).",
+   "syn": [
+    [
+     "a free day",
+     "a day with no plans",
+     "свободный день"
+    ],
+    [
+     "a holiday",
+     "many days off, or an official free day",
+     "отпуск, праздник"
+    ]
+   ],
+   "tip": "Say: Today is my day off. (not Today my day off)"
+  },
+  "in a row": {
+   "pos": "phrase",
+   "co": [
+    "two days off in a row",
+    "three times in a row",
+    "for the third year in a row"
+   ],
+   "fam": [
+    [
+     "row",
+     "noun",
+     "ряд"
+    ]
+   ],
+   "nu": "In a row = one after another, with no break.",
+   "syn": [
+    [
+     "one after another",
+     "the same meaning",
+     "один за другим"
+    ],
+    [
+     "consecutive",
+     "formal: consecutive days",
+     "последовательные"
+    ]
+   ],
+   "tip": "Not “in the row”: two days off in a row."
+  },
+  "feel like ing": {
+   "pos": "phrase",
+   "co": [
+    "I feel like eating …",
+    "Do you feel like going out?",
+    "I don’t feel like cooking tonight"
+   ],
+   "fam": [
+    [
+     "feeling",
+     "noun",
+     "чувство"
+    ]
+   ],
+   "nu": "Feel like + -ing = want to do something now. Softer than “want”.",
+   "syn": [
+    [
+     "fancy + -ing",
+     "British, very similar",
+     "хотеть, быть не прочь"
+    ],
+    [
+     "would like to",
+     "more polite and formal",
+     "хотел(а) бы"
+    ]
+   ],
+   "tip": "After feel like: -ing. I feel like eating some cheese."
+  },
+  "freezer": {
+   "pos": "noun",
+   "co": [
+    "put it in the freezer",
+    "take it out of the freezer",
+    "a freezer bag"
+   ],
+   "fam": [
+    [
+     "freeze",
+     "verb",
+     "замораживать"
+    ],
+    [
+     "frozen",
+     "adjective",
+     "замороженный"
+    ],
+    [
+     "freezing",
+     "adjective",
+     "очень холодный"
+    ]
+   ],
+   "nu": "A freezer is the cold box for frozen food (−18 °C). A fridge is for fresh food.",
+   "syn": [
+    [
+     "fridge",
+     "for fresh food, not frozen",
+     "холодильник"
+    ],
+    [
+     "I’m freezing",
+     "I’m very cold",
+     "я замёрзла"
+    ]
+   ],
+   "tip": "Something in the fridge, something in the freezer."
+  },
+  "varied": {
+   "pos": "adjective",
+   "co": [
+    "a varied menu",
+    "a varied diet",
+    "varied meals"
+   ],
+   "fam": [
+    [
+     "vary",
+     "verb",
+     "различаться, менять"
+    ],
+    [
+     "variety",
+     "noun",
+     "разнообразие"
+    ],
+    [
+     "various",
+     "adjective",
+     "различные"
+    ]
+   ],
+   "nu": "Varied /ˈveərid/ = with many different things. Variable = can change (weather, prices).",
+   "syn": [
+    [
+     "diverse",
+     "more formal",
+     "разнообразный"
+    ],
+    [
+     "various",
+     "several different (before a noun)",
+     "различные"
+    ]
+   ],
+   "tip": "A varied menu – something different every day."
+  },
+  "queue": {
+   "pos": "noun / verb",
+   "co": [
+    "a long queue",
+    "join the queue",
+    "stand in a queue",
+    "queue for bread",
+    "jump the queue"
+   ],
+   "fam": [
+    [
+     "queue",
+     "verb",
+     "стоять в очереди"
+    ],
+    [
+     "queuing",
+     "noun",
+     "стояние в очереди"
+    ]
+   ],
+   "nu": "Queue /kjuː/ is British English (and used in the Netherlands). Americans say line.",
+   "syn": [
+    [
+     "line",
+     "American English",
+     "очередь (США)"
+    ],
+    [
+     "row",
+     "things or people side by side, not waiting",
+     "ряд"
+    ]
+   ],
+   "tip": "Spelling: q-u-e-u-e, but you only say /kjuː/."
+  },
+  "join the queue": {
+   "pos": "phrase",
+   "co": [
+    "join the queue",
+    "join the end of the queue"
+   ],
+   "fam": [
+    [
+     "join",
+     "verb",
+     "присоединяться"
+    ]
+   ],
+   "nu": "Join the queue = stand at the end of a queue and wait.",
+   "syn": [
+    [
+     "get in line",
+     "American English",
+     "встать в очередь"
+    ]
+   ],
+   "tip": "When I see a queue, I join it too."
+  },
+  "cut down on": {
+   "pos": "phrasal verb",
+   "co": [
+    "cut down on sugar",
+    "cut down on bread",
+    "cut down on coffee"
+   ],
+   "fam": [
+    [
+     "cut",
+     "verb",
+     "резать, сокращать"
+    ]
+   ],
+   "nu": "Cut down on = eat or use less of something, but not stop completely.",
+   "syn": [
+    [
+     "cut out",
+     "stop completely",
+     "исключить"
+    ],
+    [
+     "limit / restrict",
+     "more formal",
+     "ограничить"
+    ]
+   ],
+   "tip": "I try to cut down on white bread."
+  },
+  "in my opinion": {
+   "pos": "phrase",
+   "co": [
+    "in my opinion, …",
+    "in my honest opinion"
+   ],
+   "fam": [
+    [
+     "opinion",
+     "noun",
+     "мнение"
+    ],
+    [
+     "opinionated",
+     "adjective",
+     "упрямый в мнениях"
+    ]
+   ],
+   "nu": "In my opinion = I think. Preposition: in, not on.",
+   "syn": [
+    [
+     "I think …",
+     "more natural in speaking",
+     "я думаю"
+    ],
+    [
+     "personally, …",
+     "to show it’s your view",
+     "лично я"
+    ]
+   ],
+   "tip": "In my opinion, it’s a great way to learn."
+  },
+  "air conditioning": {
+   "pos": "noun",
+   "co": [
+    "turn on the air conditioning",
+    "the air conditioning is too strong",
+    "dry air from the air conditioning"
+   ],
+   "fam": [
+    [
+     "air conditioner",
+     "noun",
+     "кондиционер (прибор)"
+    ]
+   ],
+   "nu": "Air conditioning = the system that makes air cold. In speaking: the AC / the air con.",
+   "syn": [
+    [
+     "heating",
+     "the system that makes air warm",
+     "отопление"
+    ],
+    [
+     "the air con",
+     "informal British",
+     "кондей"
+    ]
+   ],
+   "tip": "Not “condition” – air conditioning."
+  },
+  "get worse and worse": {
+   "pos": "phrase",
+   "co": [
+    "it’s getting worse and worse",
+    "things got worse and worse"
+   ],
+   "fam": [
+    [
+     "bad – worse – the worst",
+     "adjective",
+     "плохой – хуже – худший"
+    ]
+   ],
+   "nu": "Get + comparative + and + comparative = it changes step by step.",
+   "syn": [
+    [
+     "get better and better",
+     "the opposite",
+     "становиться всё лучше"
+    ]
+   ],
+   "tip": "It’s getting worse and worse. (not It becomes worse)"
+  },
+  "tolerate": {
+   "pos": "verb",
+   "co": [
+    "tolerate gluten",
+    "tolerate dairy",
+    "can’t tolerate"
+   ],
+   "fam": [
+    [
+     "tolerance",
+     "noun",
+     "переносимость"
+    ],
+    [
+     "intolerance",
+     "noun",
+     "непереносимость"
+    ],
+    [
+     "intolerant",
+     "adjective",
+     "с непереносимостью"
+    ]
+   ],
+   "nu": "Tolerate food = your body can eat it without problems.",
+   "syn": [
+    [
+     "digest",
+     "the stomach can process it",
+     "переваривать"
+    ],
+    [
+     "avoid",
+     "choose not to eat it",
+     "избегать"
+    ]
+   ],
+   "tip": "I can tolerate gluten, but I avoid white bread."
+  },
+  "hard to verb": {
+   "pos": "phrase",
+   "co": [
+    "it’s hard to continue",
+    "it’s hard to say",
+    "it’s easy to overlook"
+   ],
+   "fam": [
+    [
+     "hard",
+     "adjective",
+     "трудный"
+    ]
+   ],
+   "nu": "It’s + adjective + to + verb: hard to, easy to, important to.",
+   "syn": [
+    [
+     "difficult to",
+     "the same",
+     "трудно"
+    ]
+   ],
+   "tip": "It’s hard to continue. (not hard continuing)"
+  },
+  "healthiest": {
+   "pos": "adjective",
+   "co": [
+    "the healthiest fish",
+    "the healthiest option",
+    "one of the healthiest"
+   ],
+   "fam": [
+    [
+     "health",
+     "noun",
+     "здоровье"
+    ],
+    [
+     "healthy",
+     "adjective",
+     "полезный, здоровый"
+    ],
+    [
+     "healthier",
+     "adjective",
+     "полезнее"
+    ]
+   ],
+   "nu": "healthy – healthier – the healthiest (not the most healthy).",
+   "syn": [
+    [
+     "the best for you",
+     "informal",
+     "самое полезное"
+    ]
+   ],
+   "tip": "Herring is one of the healthiest fish."
   }
  }
 }

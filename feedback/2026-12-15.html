@@ -1,0 +1,102 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Anna · Lesson feedback · 15 December 2026</title><style>
+*{box-sizing:border-box}body{margin:0;background:#f6f7fb;color:#1d2433;font:16px/1.55 Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+.wrap{max-width:880px;margin:0 auto;padding:28px 18px 60px}
+header{background:linear-gradient(135deg,#eef4ff,#fdf3ff);border:1px solid #e3e8f4;border-radius:22px;padding:26px 24px}
+.kick{font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:#5b6b8c;font-weight:600}
+h1{font-size:28px;line-height:1.2;margin:6px 0 8px}h2{font-size:20px;margin:0 0 12px}h3{font-size:16px;margin:18px 0 6px}
+.lead{font-size:17px;color:#344055;margin:0}
+.card{background:#fff;border:1px solid #e6e9f1;border-radius:18px;padding:22px;margin-top:16px;box-shadow:0 1px 2px rgba(20,30,60,.04)}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}@media(max-width:700px){.grid{grid-template-columns:1fr}h1{font-size:24px}}
+.tag{display:inline-block;font-size:12px;font-weight:600;padding:3px 9px;border-radius:99px;background:#eef2fb;color:#3b4d78}
+.muted{color:#6a7590;font-size:14px}
+/* level scale */
+.scale{position:relative;margin:34px 6px 8px;height:14px;border-radius:99px;background:linear-gradient(90deg,#ffe3d6,#fff1c7 35%,#dff3e4 70%,#d9ecff)}
+.scale .fill{position:absolute;left:0;top:0;bottom:0;border-radius:99px;background:linear-gradient(90deg,#ff9a6b,#f5c04a,#4cbf7a);opacity:.9;transition:width 1.2s cubic-bezier(.2,.8,.2,1)}
+.ticks{display:flex;justify-content:space-between;margin:8px 0 0;font-size:12px;color:#6a7590;font-weight:600}
+.pin{position:absolute;top:-30px;transform:translateX(-50%);font-size:12px;font-weight:700;white-space:nowrap;transition:left 1.2s cubic-bezier(.2,.8,.2,1)}
+.pin.now{color:#1d2433}.pin.now:after{content:"";display:block;width:3px;height:22px;background:#1d2433;margin:2px auto 0;border-radius:2px}
+.pin.goal{color:#7a3fd1}.pin.goal:after{content:"";display:block;width:0;height:22px;border-left:3px dashed #7a3fd1;margin:2px auto 0}
+.dot{position:absolute;top:50%;width:10px;height:10px;margin:-5px 0 0 -5px;border-radius:50%;background:#fff;border:2px solid #9aa4bb}
+.path{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center;font-size:13px;color:#4a5570;margin:4px 0 14px}.path b{color:#1d2433}.path i{font-style:normal;color:#9aa4bb}
+.sk{display:grid;grid-template-columns:150px 1fr 48px;align-items:center;gap:10px;margin:9px 0;font-size:14px}
+.bar{height:9px;border-radius:99px;background:#eef1f7;overflow:hidden}.bar i{display:block;height:100%;border-radius:99px;transition:width 1.2s}
+/* speed */
+.big{font-size:44px;font-weight:800;line-height:1}.big small{font-size:15px;font-weight:600;color:#6a7590;margin-left:4px}
+.zone{position:relative;height:12px;border-radius:99px;margin:16px 0 6px;background:linear-gradient(90deg,#ffe3d6 0 33.3%,#fff1c7 33.3% 55.5%,#dff3e4 55.5% 77.7%,#d9ecff 77.7%)}.zone b.raw{background:none;border-left:3px dashed #1d2433;width:0}
+.zone b{position:absolute;top:-6px;width:4px;height:24px;background:#1d2433;border-radius:2px;transform:translateX(-50%);transition:left 1.2s}
+.zl{position:relative;height:16px;font-size:11px;color:#6a7590}.zl span{position:absolute;transform:translateX(-50%);white-space:nowrap}.leg{font-size:12px;color:#6a7590;margin-top:6px}
+.focus{border:2px solid #ffd7a8;background:#fffaf3}.focus .fi{display:flex;flex-direction:column;gap:2px;padding:10px 0;border-top:1px solid #f6e6d0}.focus .fi:first-of-type{border-top:0}.focus .fi span{font-size:14px;color:#4a5570}
+.hist{display:flex;align-items:flex-end;gap:8px;height:70px;margin-top:14px;border-bottom:1px solid #e6e9f1}
+.hist div{flex:0 0 34px;background:#c9d7f5;border-radius:6px 6px 0 0;position:relative}.hist div.cur{background:#4a78e0}
+.hist div span{position:absolute;bottom:-20px;left:50%;transform:translateX(-50%);font-size:10px;color:#6a7590;white-space:nowrap}
+.hist div em{position:absolute;top:-17px;left:50%;transform:translateX(-50%);font-size:11px;font-style:normal;font-weight:700}
+.stat{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:28px}.stat div{min-width:0;background:#f7f9fd;border-radius:12px;padding:10px 12px}
+.stat b{display:block;font-size:20px}.stat span{font-size:12px;color:#6a7590}
+ul{padding-left:20px;margin:6px 0}li{margin:4px 0}
+.ok li::marker{content:"✓  ";color:#2f9d5b;font-weight:700}
+table{width:100%;border-collapse:separate;border-spacing:0;font-size:14px;margin-top:6px}
+th{text-align:left;font-size:12px;text-transform:uppercase;letter-spacing:.05em;color:#6a7590;padding:8px 10px;border-bottom:1px solid #e6e9f1}
+td{padding:10px;border-bottom:1px solid #f0f2f7;vertical-align:top}
+td.bad{color:#b3261e;background:#fff5f4}td.good{color:#1e7a45;background:#f2fbf5}td.p{font-weight:600;width:24%}
+.tbl{overflow-x:auto}
+details{border:1px solid #e6e9f1;border-radius:14px;padding:4px 16px;margin:10px 0;background:#fff}
+summary{cursor:pointer;font-weight:700;padding:10px 0;list-style:none;display:flex;justify-content:space-between}summary::-webkit-details-marker{display:none}
+summary:after{content:"+";color:#4a78e0;font-size:20px;line-height:1}details[open] summary:after{content:"–"}
+.ua{color:#6a7590;font-size:13px}
+.tip{background:#f4f0ff;border-radius:12px;padding:12px 14px;margin-top:12px;font-size:15px}
+pre.pr{white-space:pre-wrap;background:#f7f9fd;border:1px solid #e6e9f1;border-radius:12px;padding:14px;font:14px/1.55 inherit;font-family:inherit;margin:10px 0}.cp{border:0;background:#4a78e0;color:#fff;font-weight:700;border-radius:10px;padding:11px 16px;min-height:44px;cursor:pointer}.cp+a{margin-left:12px;color:#4a78e0;font-weight:600}
+nav.top{display:flex;justify-content:space-between;margin:0 0 12px}nav.top a{color:#4a78e0;font-weight:700;text-decoration:none;padding:10px 4px;min-height:44px}
+footer{text-align:center;color:#8a93a8;font-size:13px;margin-top:34px}
+</style></head><body><div class="wrap">
+<nav class="top"><a href="../index.html" style="display:inline-flex;align-items:center;gap:6px;background:#fff;border:1.5px solid #d0d5e2;border-radius:12px;padding:9px 16px;min-height:44px;font-weight:700;text-decoration:none;box-shadow:0 1px 3px rgba(20,30,60,.08)">🏠 My dashboard</a><a href="index.html">📅 All feedback</a></nav>
+<header><div class="kick">Lesson feedback · 15 December 2026</div><h1>Nutrition &amp; allergies: compound nouns and food labels</h1><p class="lead">A day off, and you started with a long story about your week – about seven minutes in English, with examples and reasons, and you found the words yourself. Then we checked the restaurant chunks, learnt how compound nouns work (<i>dairy products, a food label, sourdough bread</i>) and talked about allergies and intolerances. Your English is getting longer and braver. Now we make it cleaner: the small words <b>be, to, of</b>.</p></header>
+<div class="card focus"><h2>🎯 Our focus now</h2><p class="muted" style="margin:-4px 0 10px">What we practise in every lesson and every homework until it becomes automatic.</p>
+<div class="fi"><b>1. Don’t drop the small words: be · to · of</b><span><i>Today <u>is</u> my day off · I<u>’m</u> super tired · I need <u>to</u> call · it’s hard <u>to</u> continue · a lot <u>of</u> homework</i>. Small words, big difference.</span></div>
+<div class="fi"><b>2. Past forms in your stories</b><span><i>I even made (not make) a list · the rule we got (not get) yesterday · it looked (not look) delicious</i>.</span></div>
+<div class="fi"><b>3. Ready-made chunks instead of word-by-word</b><span><i>plenty of choice · I don’t fancy eating · I feel like eating · two days off in a row · join the queue</i>.</span></div></div>
+
+<div class="card"><h2>Where you are now</h2>
+<div class="scale"><div class="fill" data-w="40" style="width:0"></div><span class="dot" style="left:38%" title="07.12 · B1"></span>
+<div class="pin now" style="left:40%">You · B1</div><div class="pin goal" style="left:50%">Goal · B1+</div></div>
+<div class="ticks"><span>A2</span><span>A2+</span><span>B1</span><span>B1+</span><span>B2</span><span>B2+</span><span>C1</span></div>
+<h3>By skill</h3><div class="sk"><span>Speaking with people</span><div class="bar"><i data-w="47" style="width:0;background:#4cbf7a"></i></div><b>B1+</b></div><div class="sk"><span>Vocabulary</span><div class="bar"><i data-w="45" style="width:0;background:#4cbf7a"></i></div><b>B1+</b></div><div class="sk"><span>Grammar accuracy</span><div class="bar"><i data-w="30" style="width:0;background:#ff9a6b"></i></div><b>B1−</b></div><div class="sk"><span>Fluency</span><div class="bar"><i data-w="42" style="width:0;background:#4cbf7a"></i></div><b>B1</b></div><div class="sk"><span>Pronunciation</span><div class="bar"><i data-w="36" style="width:0;background:#f5c04a"></i></div><b>B1</b></div>
+<p class="muted">AI estimate from the lesson recording (CEFR descriptors). The grey dot is your previous lesson. Fluency went up: you kept talking even when a word was missing.</p>
+<div class="tip">When you don’t know a word, you already describe it in English: <i>“like a frozen camera”</i> → we found <b>freezer</b>. That’s exactly the skill we wanted last time. Keep doing it.</div></div>
+
+<div class="grid"><div class="card"><h2>Better since last time</h2><ul class="ok"><li><b>The healthiest:</b> you fixed <i>the most healthy</i> from 7 Dec yourself.</li><li><b>Does it suit you?</b> – no extra -s now.</li><li><b>Plenty of choice</b> came out in free talk, not only in the exercise.</li><li><b>You correct your own past forms:</b> <i>she has been working · it was look → it looked · I get → I’ve got</i>.</li></ul></div>
+<div class="card"><h2>What you do well</h2><ul class="ok"><li><b>Long stories with reasons:</b> what the problem is, why, and what it means for you – in English.</li><li><b>Great phrase of the day:</b> <i>“I’m not complaining to complain. I complain to fix it.”</i></li><li><b>Compound nouns you used:</b> <i>dairy products, shopping list, food label, meal prep, whole grain bread, sourdough bread</i>.</li><li><b>Allergy vs intolerance:</b> you explained the difference with your own examples.</li></ul></div></div>
+
+<div class="card"><h2>What we did</h2><ol>
+<li><b>Warm-up chat:</b> your day off, the team-building party, the weather inside a shop – <i>a day off, two days off in a row, air conditioning</i>.</li>
+<li><b>Homework check (1B):</b> restaurant chunks – <i>got my order wrong, I don’t fancy eating, book a table in advance, allergic to</i>.</li>
+<li><b>Your patterns from 7 Dec (1C):</b> once a week, the healthiest, plenty of choice, does it suit you, it’s hard to continue.</li>
+<li><b>Compound nouns (2A–2C):</b> the first noun says what kind, it has no -s, the stress is on it; <i>a coffee cup ≠ a cup of coffee</i>.</li>
+<li><b>Coach talk:</b> weekly meal plans, the fridge and the <i>freezer</i>, <i>I feel like eating some cheese</i>.</li>
+<li><b>Allergy or intolerance (4A):</b> Nina’s case, lactose, gluten, whole grain and sourdough bread, queues at Dutch bakeries.</li>
+<li><b>Not done yet – it’s in your homework:</b> the nutrition coach’s blog post about food labels (3) and recommending a place to eat (5).</li></ol></div>
+
+<div class="card"><h2>What to work on</h2><p class="muted">Patterns that came up several times, not single slips.</p>
+<div class="tbl"><table><tr><th>Pattern</th><th>You said</th><th>Better</th></tr>
+<tr><td class="p">1. “be” is missing</td><td class="bad">today my day off · I super tired · she most smart person</td><td class="good">today <b>is</b> my day off · I<b>’m</b> super tired · she<b>’s the smartest</b> person</td></tr>
+<tr><td class="p">2. to + verb, -ing</td><td class="bad">I need make it five times · it’s hard continuing · I don’t eat sushi tonight</td><td class="good">I need <b>to</b> do it five times · it’s hard <b>to continue</b> · I don’t <b>fancy eating</b> sushi tonight</td></tr>
+<tr><td class="p">3. Past in stories</td><td class="bad">the last rule I get yesterday · I even make a list</td><td class="good">the last rule we <b>got</b> yesterday · I even <b>made</b> a list</td></tr>
+<tr><td class="p">4. a lot of, plenty of, these</td><td class="bad">I did a lot homework · there are plenty of choice · this conditions</td><td class="good">a lot <b>of</b> homework · there<b>’s</b> plenty of choice · <b>these</b> conditions</td></tr>
+<tr><td class="p">5. Sound-alike words</td><td class="bad">milk diary · the coffee around the corner is cheap · so doughed bread</td><td class="good"><b>dairy</b> /ˈdeəri/ · the <b>café</b> /ˈkæfeɪ/ round the corner · <b>sourdough</b> /ˈsaʊədəʊ/ bread</td></tr>
+<tr><td class="p">6. Russian word, English letters</td><td class="bad">a frozen camera · a variable menu · lines of people · I did the analysis</td><td class="good">a <b>freezer</b> · a <b>varied</b> menu · <b>queues</b> · I <b>had a test</b></td></tr>
+<tr><td class="p">7. Fixed phrases</td><td class="bad">two days in the row day off · on my opinion · it becomes worse and worse · struggling about</td><td class="good">two days off <b>in a row</b> · <b>in</b> my opinion · it’s <b>getting</b> worse and worse · struggling <b>with</b></td></tr>
+</table></div>
+<div class="tip">Before you speak, look for the verb: <b>Is there a verb?</b> <i>Today <u>is</u>…, I<u>’m</u>…</i> <b>Is there a second verb?</b> → <b>to</b> + verb: <i>I need <u>to</u> call, it’s hard <u>to</u> continue</i>.</div></div>
+
+<div class="card"><h2>Rules card</h2><p class="muted">Open a rule when you do homework.</p>
+<details><summary><b>1. The small words: be · to · of</b></summary><p><b>be</b> before an adjective, a noun or -ing: <i>Today is my day off. I’m tired. We’re going to have a party.</i><br><b>to</b> after need / want / try / hard / easy: <i>I need to call. I try to cut down on bread. It’s hard to continue.</i><br><b>of</b> after a lot / plenty / a cup: <i>a lot of homework, plenty of choice, a cup of coffee</i>.</p></details>
+<details><summary><b>2. Compound nouns</b></summary><p>The first noun says <b>what kind</b>: <i>a sushi place, a food label</i>. It has <b>no -s</b>: <i>a vegetable soup, a two-week plan, a five-star hotel, my seven-year-old son</i>. The <b>stress</b> is on the first noun: <i>DAIRY products, FOOD label</i>. Container or content: <i>a coffee cup</i> (for coffee, maybe empty) ≠ <i>a cup of coffee</i> (with coffee in it).</p></details>
+<details><summary><b>3. fancy / feel like + -ing</b></summary><p><i>I don’t fancy eating sushi tonight. I feel like eating some cheese. Do you feel like going to the bakery?</i> After both: <b>-ing</b>.</p></details>
+<details><summary><b>4. Sound-alikes</b></summary><p><b>dairy</b> /ˈdeəri/ – milk, cheese, yoghurt · <b>diary</b> /ˈdaɪəri/ – a notebook for every day (a food diary)<br><b>café</b> /ˈkæfeɪ/ – a place · <b>coffee</b> /ˈkɒfi/ – a drink<br><b>sourdough</b> /ˈsaʊədəʊ/ – bread with natural yeast</p></details>
+<details><summary><b>5. Queue, row, line</b></summary><p>In the UK and the Netherlands people say <b>a queue</b> /kjuː/: <i>There’s always a queue at that bakery. When I see a queue, I join it.</i> (In the US: <i>a line</i>.) <b>In a row</b> = one after another: <i>two days off in a row</i>.</p></details></div>
+
+<div class="card"><h2>Words to recycle</h2><p class="muted">Use each one in your homework and in our next lesson.</p>
+<p><i>a day off · two days off in a row · air conditioning · I feel like + -ing · a freezer · a varied menu · a queue · join the queue · sourdough bread · whole grain · dairy products · a food label · cut down on · in my opinion · it’s getting worse and worse</i></p></div>
+
+<div class="card"><h2>Next lesson</h2><p>Two things: <b>1)</b> the small words <i>be, to, of</i> – I’ll stop you every time one is missing; <b>2)</b> you recommend a café or a bakery to a client with an intolerance, 1–2 minutes, with 5–6 chunks. We’ll also talk about the food label article from your homework. Before that: <a href="../lessons/homework-2026-12-15.html">your homework</a>.</p></div>
+<footer>Valentyna Hordiienko · Middle Learning Architect</footer></div>
+<script>requestAnimationFrame(()=>setTimeout(()=>document.querySelectorAll('[data-w]').forEach(e=>e.style.width=e.dataset.w+'%'),120))</script></body></html>
