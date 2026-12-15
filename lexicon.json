@@ -1,0 +1,1092 @@
+{
+ "_about": "Anna (ge-anna) word details for vocab-kit.js word cards; translations in Russian like her lesson pages. Same format as bp-admin/lexicon.json; these entries win over the shared ones.",
+ "words": {
+  "food label": {
+   "pos": "noun",
+   "co": [
+    "read the food label",
+    "check the label for added sugar",
+    "nutrition label",
+    "the label says ..."
+   ],
+   "fam": [
+    [
+     "label",
+     "verb",
+     "маркировать"
+    ],
+    [
+     "labelling",
+     "noun",
+     "маркировка"
+    ]
+   ],
+   "nu": "A food label is the information on the package: ingredients, nutrients, allergens.",
+   "syn": [
+    [
+     "ingredients list",
+     "only the list of what is inside, not the numbers",
+     "список ингредиентов"
+    ],
+    [
+     "nutrition facts",
+     "the table with calories, fat, sugar (US English)",
+     "таблица пищевой ценности"
+    ],
+    [
+     "packaging",
+     "the box or bag itself, not the information",
+     "упаковка"
+    ]
+   ],
+   "tip": "Coach phrase: Always read the label before you buy."
+  },
+  "blood sugar": {
+   "pos": "noun",
+   "co": [
+    "blood sugar levels",
+    "keep your blood sugar stable",
+    "a blood sugar spike",
+    "low blood sugar"
+   ],
+   "fam": [
+    [
+     "blood",
+     "noun",
+     "кровь"
+    ],
+    [
+     "sugary",
+     "adjective",
+     "сладкий, с сахаром"
+    ]
+   ],
+   "nu": "In everyday English we say blood sugar; doctors say blood glucose.",
+   "syn": [
+    [
+     "blood glucose",
+     "the medical term, same meaning",
+     "глюкоза в крови"
+    ],
+    [
+     "a sugar spike / crash",
+     "when blood sugar goes up fast / falls fast",
+     "скачок / падение сахара"
+    ]
+   ],
+   "tip": "Useful with clients: White bread makes your blood sugar spike."
+  },
+  "portion size": {
+   "pos": "noun",
+   "co": [
+    "control your portion size",
+    "reduce portion sizes",
+    "a normal portion size",
+    "huge portions"
+   ],
+   "fam": [
+    [
+     "portion",
+     "noun",
+     "порция"
+    ],
+    [
+     "portion control",
+     "noun",
+     "контроль порций"
+    ]
+   ],
+   "nu": "Portion = how much food YOU put on your plate.",
+   "syn": [
+    [
+     "serving",
+     "the amount the package or recipe says (one serving = 30 g)",
+     "порция (на упаковке)"
+    ],
+    [
+     "helping",
+     "informal: a second helping = another plate",
+     "порция (добавка)"
+    ]
+   ],
+   "tip": "A serving is on the label; a portion is what you actually eat."
+  },
+  "junk food": {
+   "pos": "noun, uncountable",
+   "co": [
+    "eat junk food",
+    "cut down on junk food",
+    "avoid junk food",
+    "junk food cravings"
+   ],
+   "fam": [
+    [
+     "junk",
+     "noun",
+     "мусор, хлам"
+    ]
+   ],
+   "nu": "Junk food is uncountable: some junk food, not a junk food.",
+   "syn": [
+    [
+     "fast food",
+     "food from places like McDonald's, quick to buy",
+     "фастфуд"
+    ],
+    [
+     "processed food",
+     "food changed in a factory; not always unhealthy, but often",
+     "переработанные продукты"
+    ],
+    [
+     "snacks",
+     "small amounts between meals, can be healthy",
+     "перекусы"
+    ]
+   ],
+   "tip": "Say: I try to cut down on junk food. (not: I try to eat less junks)"
+  },
+  "dairy products": {
+   "pos": "noun, plural",
+   "co": [
+    "avoid dairy products",
+    "low-fat dairy products",
+    "dairy-free",
+    "cut out dairy"
+   ],
+   "fam": [
+    [
+     "dairy",
+     "noun / adjective",
+     "молочка; молочный"
+    ],
+    [
+     "dairy-free",
+     "adjective",
+     "без молочных продуктов"
+    ]
+   ],
+   "nu": "In everyday speech people just say dairy: I don't eat dairy.",
+   "syn": [
+    [
+     "milk products",
+     "more simple, same meaning",
+     "молочные продукты"
+    ],
+    [
+     "lactose",
+     "the sugar in milk; the problem for intolerant people",
+     "лактоза"
+    ]
+   ],
+   "tip": "Pronunciation: dairy /ˈdeəri/ – not like diary /ˈdaɪəri/."
+  },
+  "shopping list": {
+   "pos": "noun",
+   "co": [
+    "make a shopping list",
+    "stick to your shopping list",
+    "add something to the list",
+    "a healthy shopping list"
+   ],
+   "fam": [
+    [
+     "shop",
+     "verb",
+     "делать покупки"
+    ],
+    [
+     "shopper",
+     "noun",
+     "покупатель"
+    ]
+   ],
+   "nu": "Stick to the list = buy only what is on it.",
+   "syn": [
+    [
+     "a grocery list",
+     "the same, more US English",
+     "список продуктов"
+    ],
+    [
+     "groceries",
+     "the food you buy in a supermarket",
+     "продукты"
+    ]
+   ],
+   "tip": "Coach tip: Make a shopping list and stick to it, so you don't buy snacks."
+  },
+  "meal prep": {
+   "pos": "noun / verb",
+   "co": [
+    "do meal prep on Sundays",
+    "meal prep for the week",
+    "meal prep containers",
+    "meal-prep lunches"
+   ],
+   "fam": [
+    [
+     "meal",
+     "noun",
+     "приём пищи"
+    ],
+    [
+     "prepare",
+     "verb",
+     "готовить"
+    ],
+    [
+     "preparation",
+     "noun",
+     "подготовка"
+    ]
+   ],
+   "nu": "Meal prep = cooking several meals in advance and keeping them in boxes.",
+   "syn": [
+    [
+     "batch cooking",
+     "cooking a big amount at once, very close",
+     "готовка впрок"
+    ],
+    [
+     "cook from scratch",
+     "cook from basic ingredients, not ready food",
+     "готовить с нуля"
+    ]
+   ],
+   "tip": "Say: I do my meal prep on Sundays. (do, not make)"
+  },
+  "salad bowl a bowl of salad": {
+   "pos": "noun",
+   "co": [
+    "a salad bowl = the bowl",
+    "a bowl of salad = the food",
+    "a cup of coffee / a coffee cup"
+   ],
+   "fam": [
+    [
+     "bowl",
+     "noun",
+     "миска"
+    ]
+   ],
+   "nu": "Noun + noun = what kind of thing (a salad bowl, maybe empty). Noun + of + noun = what is inside (a bowl of salad).",
+   "syn": [
+    [
+     "a coffee cup / a cup of coffee",
+     "same rule: the cup / the drink",
+     "чашка для кофе / чашка кофе"
+    ],
+    [
+     "a water bottle / a bottle of water",
+     "same rule",
+     "бутылка для воды / бутылка воды"
+    ]
+   ],
+   "tip": "Which can you eat? A bowl of salad."
+  },
+  "nutrients": {
+   "pos": "noun, plural",
+   "co": [
+    "essential nutrients",
+    "rich in nutrients",
+    "absorb nutrients",
+    "get all the nutrients you need"
+   ],
+   "fam": [
+    [
+     "nutrition",
+     "noun",
+     "питание (наука)"
+    ],
+    [
+     "nutritious",
+     "adjective",
+     "питательный"
+    ],
+    [
+     "nutritionist",
+     "noun",
+     "нутрициолог"
+    ]
+   ],
+   "nu": "Nutrients are the parts of food your body needs: protein, vitamins, minerals.",
+   "syn": [
+    [
+     "nutrition",
+     "the whole topic of food and health, uncountable",
+     "питание"
+    ],
+    [
+     "nutritional value",
+     "how many nutrients a food has",
+     "пищевая ценность"
+    ],
+    [
+     "vitamins and minerals",
+     "types of nutrients",
+     "витамины и минералы"
+    ]
+   ],
+   "tip": "nutrients (things) · nutrition (the topic) · nutritious (adjective): Oats are nutritious."
+  },
+  "fibre": {
+   "pos": "noun, uncountable",
+   "co": [
+    "high in fibre",
+    "a good source of fibre",
+    "dietary fibre",
+    "eat more fibre"
+   ],
+   "fam": [
+    [
+     "fibrous",
+     "adjective",
+     "волокнистый"
+    ]
+   ],
+   "nu": "British: fibre; American: fiber. Uncountable: a lot of fibre.",
+   "syn": [
+    [
+     "roughage",
+     "old-fashioned word for fibre",
+     "грубая клетчатка"
+    ],
+    [
+     "whole grains",
+     "foods that give you fibre",
+     "цельные злаки"
+    ]
+   ],
+   "tip": "Coach phrase: Oats and lentils are high in fibre, so they keep you full."
+  },
+  "added sugar": {
+   "pos": "noun",
+   "co": [
+    "no added sugar",
+    "full of added sugar",
+    "cut down on added sugar",
+    "hidden added sugar"
+   ],
+   "fam": [
+    [
+     "add",
+     "verb",
+     "добавлять"
+    ],
+    [
+     "sugary",
+     "adjective",
+     "сладкий"
+    ]
+   ],
+   "nu": "Added sugar is put in by the producer. Natural sugar is already in fruit or milk.",
+   "syn": [
+    [
+     "natural sugar",
+     "sugar that is already in the food",
+     "натуральный сахар"
+    ],
+    [
+     "sweetener",
+     "something used instead of sugar",
+     "подсластитель"
+    ],
+    [
+     "sugar-free",
+     "with no sugar at all",
+     "без сахара"
+    ]
+   ],
+   "tip": "On a label: No added sugar does not mean sugar-free."
+  },
+  "saturated fat": {
+   "pos": "noun",
+   "co": [
+    "high in saturated fat",
+    "reduce saturated fat",
+    "saturated and unsaturated fats"
+   ],
+   "fam": [
+    [
+     "fat",
+     "noun",
+     "жир"
+    ],
+    [
+     "fatty",
+     "adjective",
+     "жирный"
+    ],
+    [
+     "low-fat",
+     "adjective",
+     "обезжиренный"
+    ]
+   ],
+   "nu": "Saturated fat comes mostly from animal products: butter, cheese, red meat.",
+   "syn": [
+    [
+     "unsaturated fat",
+     "the healthier kind: olive oil, nuts, fish",
+     "ненасыщенные жиры"
+    ],
+    [
+     "trans fat",
+     "the worst kind, in some processed food",
+     "трансжиры"
+    ],
+    [
+     "healthy fats",
+     "everyday coach phrase for unsaturated fats",
+     "полезные жиры"
+    ]
+   ],
+   "tip": "Stress: SATurated /ˈsætʃəreɪtɪd/."
+  },
+  "whole grain": {
+   "pos": "adjective / noun",
+   "co": [
+    "whole grain bread",
+    "whole grain pasta",
+    "choose whole grains"
+   ],
+   "fam": [
+    [
+     "grain",
+     "noun",
+     "зерно"
+    ],
+    [
+     "wholemeal",
+     "adjective",
+     "из муки грубого помола (UK)"
+    ]
+   ],
+   "nu": "Whole grain = the whole seed is used, so it keeps the fibre.",
+   "syn": [
+    [
+     "wholemeal",
+     "British word for bread and flour, very close",
+     "цельнозерновой (о хлебе)"
+    ],
+    [
+     "refined",
+     "the opposite: white flour, white rice",
+     "рафинированный"
+    ],
+    [
+     "multigrain",
+     "many kinds of grain, but not always whole",
+     "мультизерновой"
+    ]
+   ],
+   "tip": "Multigrain is not the same as whole grain. Check the label!"
+  },
+  "processed": {
+   "pos": "adjective",
+   "co": [
+    "processed food",
+    "highly processed",
+    "processed meat",
+    "ultra-processed food"
+   ],
+   "fam": [
+    [
+     "process",
+     "verb / noun",
+     "обрабатывать; процесс"
+    ],
+    [
+     "processing",
+     "noun",
+     "обработка"
+    ],
+    [
+     "unprocessed",
+     "adjective",
+     "необработанный"
+    ]
+   ],
+   "nu": "Processed = changed in a factory. Ultra-processed = with many additives you don't use at home.",
+   "syn": [
+    [
+     "fresh",
+     "the opposite: not changed, not packaged",
+     "свежий"
+    ],
+    [
+     "ready meals",
+     "processed food you only heat up",
+     "готовые блюда"
+    ],
+    [
+     "refined",
+     "processed so the fibre is taken out",
+     "рафинированный"
+    ]
+   ],
+   "tip": "Pronunciation: processed /ˈprəʊsest/ – two syllables."
+  },
+  "high in low in rich in": {
+   "pos": "phrase",
+   "co": [
+    "high in protein",
+    "low in calories",
+    "rich in vitamins",
+    "full of sugar"
+   ],
+   "fam": [
+    [
+     "high",
+     "adjective",
+     "высокий"
+    ],
+    [
+     "low",
+     "adjective",
+     "низкий"
+    ],
+    [
+     "rich",
+     "adjective",
+     "богатый"
+    ]
+   ],
+   "nu": "high in / low in = the amount (neutral). rich in = a lot of something good. full of = a lot, often something bad.",
+   "syn": [
+    [
+     "rich in",
+     "only for good things: rich in omega-3",
+     "богат (полезным)"
+    ],
+    [
+     "full of",
+     "often negative: full of sugar",
+     "полно (часто вредного)"
+    ],
+    [
+     "a good source of",
+     "coach phrase for a lot of something good",
+     "хороший источник"
+    ]
+   ],
+   "tip": "high IN sugar, not high of sugar."
+  },
+  "serving": {
+   "pos": "noun",
+   "co": [
+    "per serving",
+    "one serving contains ...",
+    "serving size",
+    "two servings of vegetables"
+   ],
+   "fam": [
+    [
+     "serve",
+     "verb",
+     "подавать; рассчитано на"
+    ]
+   ],
+   "nu": "A serving is the amount on the label or in the recipe: This pack serves 4.",
+   "syn": [
+    [
+     "portion",
+     "how much you really eat",
+     "порция"
+    ],
+    [
+     "helping",
+     "informal, at the table: a second helping",
+     "добавка"
+    ]
+   ],
+   "tip": "On labels: Per serving (30 g): 120 kcal."
+  },
+  "allergic to": {
+   "pos": "adjective + preposition",
+   "co": [
+    "be allergic to nuts",
+    "severely allergic to",
+    "an allergic reaction"
+   ],
+   "fam": [
+    [
+     "allergy",
+     "noun",
+     "аллергия"
+    ],
+    [
+     "allergen",
+     "noun",
+     "аллерген"
+    ],
+    [
+     "allergic",
+     "adjective",
+     "аллергический"
+    ]
+   ],
+   "nu": "allergic TO something; have an allergy TO something.",
+   "syn": [
+    [
+     "intolerant to / of",
+     "the body can't digest it well; not dangerous like an allergy",
+     "непереносимость"
+    ],
+    [
+     "sensitive to",
+     "a mild reaction",
+     "чувствительность"
+    ]
+   ],
+   "tip": "Stress: alLERgic /əˈlɜːdʒɪk/, but ALlergy /ˈælədʒi/."
+  },
+  "lactose intolerant": {
+   "pos": "adjective",
+   "co": [
+    "be lactose intolerant",
+    "lactose intolerance",
+    "lactose-free milk"
+   ],
+   "fam": [
+    [
+     "intolerance",
+     "noun",
+     "непереносимость"
+    ],
+    [
+     "lactose-free",
+     "adjective",
+     "безлактозный"
+    ]
+   ],
+   "nu": "Intolerance = problems with digestion (bloating). Allergy = the immune system reacts, can be dangerous.",
+   "syn": [
+    [
+     "allergic to milk",
+     "an allergy to milk protein, more serious",
+     "аллергия на молоко"
+    ],
+    [
+     "dairy-free",
+     "no milk products at all",
+     "без молочных"
+    ],
+    [
+     "lactose-free",
+     "the milk is there, but without lactose",
+     "безлактозный"
+    ]
+   ],
+   "tip": "A lactose intolerant client can often eat lactose-free yoghurt."
+  },
+  "gluten free dairy free": {
+   "pos": "adjective",
+   "co": [
+    "gluten-free bread",
+    "a gluten-free option",
+    "dairy-free dessert",
+    "Is this dairy-free?"
+   ],
+   "fam": [
+    [
+     "gluten",
+     "noun",
+     "глютен"
+    ],
+    [
+     "dairy",
+     "noun",
+     "молочные продукты"
+    ]
+   ],
+   "nu": "-free = without. sugar-free, alcohol-free.",
+   "syn": [
+    [
+     "without gluten",
+     "same meaning, less natural on menus",
+     "без глютена"
+    ],
+    [
+     "low-gluten",
+     "there is some gluten, not zero",
+     "с низким содержанием глютена"
+    ],
+    [
+     "vegan",
+     "no animal products at all, so also dairy-free",
+     "веганский"
+    ]
+   ],
+   "tip": "In a café: Do you have any gluten-free options?"
+  },
+  "may contain traces of": {
+   "pos": "phrase",
+   "co": [
+    "may contain traces of nuts",
+    "traces of milk",
+    "made in a factory that handles ..."
+   ],
+   "fam": [
+    [
+     "trace",
+     "noun",
+     "след"
+    ],
+    [
+     "contain",
+     "verb",
+     "содержать"
+    ]
+   ],
+   "nu": "The producer says there could be a very small amount of the allergen.",
+   "syn": [
+    [
+     "contains",
+     "it is definitely in the food",
+     "содержит"
+    ],
+    [
+     "cross-contamination",
+     "how the traces get there",
+     "перекрёстное загрязнение"
+    ],
+    [
+     "free from",
+     "it is not in the food",
+     "не содержит"
+    ]
+   ],
+   "tip": "For a client with a serious allergy, may contain traces of means: don't eat it."
+  },
+  "reaction": {
+   "pos": "noun",
+   "co": [
+    "an allergic reaction",
+    "have a reaction to",
+    "a severe / mild reaction",
+    "cause a reaction"
+   ],
+   "fam": [
+    [
+     "react",
+     "verb",
+     "реагировать"
+    ],
+    [
+     "reactive",
+     "adjective",
+     "реактивный"
+    ]
+   ],
+   "nu": "have a reaction TO something.",
+   "syn": [
+    [
+     "symptoms",
+     "the signs you see: rash, swelling",
+     "симптомы"
+    ],
+    [
+     "side effect",
+     "an unwanted effect of a medicine",
+     "побочный эффект"
+    ],
+    [
+     "anaphylaxis",
+     "a very dangerous allergic reaction",
+     "анафилаксия"
+    ]
+   ],
+   "tip": "She had a bad reaction to peanuts."
+  },
+  "rash swelling bloating": {
+   "pos": "noun",
+   "co": [
+    "come out in a rash",
+    "swelling of the lips",
+    "feel bloated",
+    "bloating after meals"
+   ],
+   "fam": [
+    [
+     "swell",
+     "verb",
+     "опухать"
+    ],
+    [
+     "swollen",
+     "adjective",
+     "опухший"
+    ],
+    [
+     "bloated",
+     "adjective",
+     "вздутый"
+    ]
+   ],
+   "nu": "A rash and swelling are typical for an allergy. Bloating is typical for an intolerance.",
+   "syn": [
+    [
+     "itchy",
+     "when you want to scratch",
+     "зудящий"
+    ],
+    [
+     "stomach ache",
+     "pain in the stomach",
+     "боль в животе"
+    ],
+    [
+     "hives",
+     "a rash with raised red spots",
+     "крапивница"
+    ]
+   ],
+   "tip": "I feel bloated after I eat dairy. (feel + adjective)"
+  },
+  "cross contamination": {
+   "pos": "noun",
+   "co": [
+    "risk of cross-contamination",
+    "avoid cross-contamination",
+    "separate boards to prevent cross-contamination"
+   ],
+   "fam": [
+    [
+     "contaminate",
+     "verb",
+     "загрязнять"
+    ],
+    [
+     "contaminated",
+     "adjective",
+     "загрязнённый"
+    ]
+   ],
+   "nu": "Cross-contamination = a small amount of an allergen gets into other food, e.g. the same knife or oil.",
+   "syn": [
+    [
+     "may contain traces of",
+     "what the label says because of it",
+     "может содержать следы"
+    ],
+    [
+     "shared equipment",
+     "the same pans or boards for different food",
+     "общее оборудование"
+    ]
+   ],
+   "tip": "Ask in a café: Do you use a separate fryer for gluten-free food?"
+  },
+  "coeliac disease": {
+   "pos": "noun",
+   "co": [
+    "have coeliac disease",
+    "be diagnosed with coeliac disease",
+    "people with coeliac disease"
+   ],
+   "fam": [
+    [
+     "coeliac",
+     "adjective / noun",
+     "целиакийный; человек с целиакией"
+    ]
+   ],
+   "nu": "British: coeliac; American: celiac. It's a disease, not a choice, so gluten-free is a must.",
+   "syn": [
+    [
+     "gluten intolerance",
+     "milder problems with gluten, not the same disease",
+     "непереносимость глютена"
+    ],
+    [
+     "wheat allergy",
+     "an allergy to wheat, a different condition",
+     "аллергия на пшеницу"
+    ]
+   ],
+   "tip": "Pronunciation: /ˈsiːliæk/ – SEE-lee-ak."
+  },
+  "you should definitely try": {
+   "pos": "phrase",
+   "co": [
+    "You should definitely try the soup.",
+    "You should definitely try their brunch."
+   ],
+   "fam": [
+    [
+     "definite",
+     "adjective",
+     "определённый"
+    ],
+    [
+     "definitely",
+     "adverb",
+     "обязательно, точно"
+    ]
+   ],
+   "nu": "A strong, friendly recommendation.",
+   "syn": [
+    [
+     "I'd really recommend ...",
+     "a bit more polite and neutral",
+     "очень рекомендую"
+    ],
+    [
+     "Don't miss ...",
+     "very enthusiastic",
+     "не пропусти"
+    ],
+    [
+     "It's worth trying ...",
+     "neutral: it's good enough to try",
+     "стоит попробовать"
+    ]
+   ],
+   "tip": "definitely goes before the main verb: You should definitely try it."
+  },
+  "i'd really recommend": {
+   "pos": "phrase",
+   "co": [
+    "I'd really recommend the salmon.",
+    "I'd really recommend booking.",
+    "I'd recommend going early."
+   ],
+   "fam": [
+    [
+     "recommendation",
+     "noun",
+     "рекомендация"
+    ],
+    [
+     "recommended",
+     "adjective",
+     "рекомендуемый"
+    ]
+   ],
+   "nu": "recommend + noun or + -ing: I'd recommend booking. Not: I'd recommend you to book.",
+   "syn": [
+    [
+     "I'd suggest ...",
+     "softer, also + -ing",
+     "я бы предложила"
+    ],
+    [
+     "You should definitely ...",
+     "stronger, more friendly",
+     "обязательно"
+    ],
+    [
+     "I wouldn't recommend ...",
+     "negative recommendation",
+     "я бы не советовала"
+    ]
+   ],
+   "tip": "I'd = I would."
+  },
+  "it's a great place to": {
+   "pos": "phrase",
+   "co": [
+    "It's a great place to meet friends.",
+    "It's a great place for brunch.",
+    "It's the perfect place to ..."
+   ],
+   "fam": [
+    [
+     "place",
+     "noun",
+     "место"
+    ]
+   ],
+   "nu": "a great place TO + verb or a great place FOR + noun.",
+   "syn": [
+    [
+     "It's ideal for ...",
+     "more formal",
+     "идеально подходит для"
+    ],
+    [
+     "It's perfect for ...",
+     "enthusiastic",
+     "отлично подходит для"
+    ]
+   ],
+   "tip": "It's a great place to eat out with clients who are on a diet."
+  },
+  "make sure you book in advance": {
+   "pos": "phrase",
+   "co": [
+    "make sure you book",
+    "book a table in advance",
+    "book ahead",
+    "it gets busy"
+   ],
+   "fam": [
+    [
+     "booking",
+     "noun",
+     "бронирование"
+    ],
+    [
+     "advance",
+     "noun",
+     "in advance = заранее"
+    ]
+   ],
+   "nu": "make sure + you + verb: a friendly warning.",
+   "syn": [
+    [
+     "book ahead",
+     "the same, more informal",
+     "забронировать заранее"
+    ],
+    [
+     "reserve a table",
+     "more formal",
+     "зарезервировать столик"
+    ],
+    [
+     "It gets really busy",
+     "the reason why",
+     "там бывает очень людно"
+    ]
+   ],
+   "tip": "in advance, not before advance."
+  },
+  "i wouldn't order it's quite heavy": {
+   "pos": "phrase",
+   "co": [
+    "I wouldn't order the pasta – it's quite heavy.",
+    "it's quite rich",
+    "it's a bit greasy"
+   ],
+   "fam": [
+    [
+     "heavy",
+     "adjective",
+     "тяжёлый (о еде)"
+    ]
+   ],
+   "nu": "A polite negative recommendation with a reason.",
+   "syn": [
+    [
+     "rich",
+     "a lot of cream, butter or sugar",
+     "жирный, сытный"
+    ],
+    [
+     "greasy",
+     "too much oil, negative",
+     "жирный, масляный"
+    ],
+    [
+     "filling",
+     "makes you full, not always negative",
+     "сытный"
+    ]
+   ],
+   "tip": "quite = довольно: it's quite heavy."
+  }
+ }
+}
