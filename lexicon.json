@@ -1087,6 +1087,4707 @@
     ]
    ],
    "tip": "quite = довольно: it's quite heavy."
+  },
+  "service": {
+   "pos": "noun",
+   "co": [
+    "the service was slow",
+    "friendly service",
+    "excellent service",
+    "service charge"
+   ],
+   "fam": [
+    [
+     "serve",
+     "verb",
+     "обслуживать, подавать"
+    ],
+    [
+     "server",
+     "noun",
+     "официант (US)"
+    ]
+   ],
+   "nu": "In a restaurant, service = how the staff look after you.",
+   "syn": [
+    [
+     "staff",
+     "the people who work there",
+     "персонал"
+    ],
+    [
+     "service charge",
+     "money added to the bill for service",
+     "плата за обслуживание"
+    ],
+    [
+     "tip",
+     "money you leave yourself",
+     "чаевые"
+    ]
+   ],
+   "tip": "The food was great, but the service was slow."
+  },
+  "packed": {
+   "pos": "adjective",
+   "co": [
+    "absolutely packed",
+    "packed with people",
+    "packed at the weekend"
+   ],
+   "fam": [
+    [
+     "pack",
+     "verb",
+     "упаковывать; набиваться"
+    ],
+    [
+     "packed lunch",
+     "noun",
+     "еда с собой"
+    ]
+   ],
+   "nu": "Packed = so full there is no space. Informal and very common.",
+   "syn": [
+    [
+     "busy",
+     "full, but less strong",
+     "людно"
+    ],
+    [
+     "crowded",
+     "full of people, often uncomfortable",
+     "переполненный"
+    ],
+    [
+     "quiet",
+     "the opposite",
+     "тихо, мало людей"
+    ]
+   ],
+   "tip": "It's always packed on Fridays, so book in advance."
+  },
+  "terrace": {
+   "pos": "noun",
+   "co": [
+    "sit on the terrace",
+    "a sunny terrace",
+    "a roof terrace",
+    "outdoor seating"
+   ],
+   "fam": [
+    [
+     "terraced",
+     "adjective",
+     "террасный"
+    ]
+   ],
+   "nu": "A terrace is the outdoor area of a café or restaurant.",
+   "syn": [
+    [
+     "outdoor seating",
+     "the tables outside, neutral",
+     "места на улице"
+    ],
+    [
+     "patio",
+     "a small terrace, often at home",
+     "патио"
+    ],
+    [
+     "balcony",
+     "on an upper floor",
+     "балкон"
+    ]
+   ],
+   "tip": "Stress: TERrace /ˈterəs/."
+  },
+  "vegetarian": {
+   "pos": "noun / adjective",
+   "co": [
+    "vegetarian options",
+    "a vegetarian dish",
+    "strict vegetarian",
+    "go vegetarian"
+   ],
+   "fam": [
+    [
+     "vegetable",
+     "noun",
+     "овощ"
+    ],
+    [
+     "veggie",
+     "adjective, informal",
+     "вегетарианский"
+    ]
+   ],
+   "nu": "Vegetarian = no meat or fish. Vegan = no animal products at all.",
+   "syn": [
+    [
+     "vegan",
+     "no milk, eggs or honey either",
+     "веган"
+    ],
+    [
+     "plant-based",
+     "mostly plants, popular in marketing",
+     "растительный"
+    ],
+    [
+     "pescatarian",
+     "no meat, but eats fish",
+     "пескетарианец"
+    ]
+   ],
+   "tip": "Do you have any vegetarian options?"
+  },
+  "suit everyone": {
+   "pos": "verb",
+   "co": [
+    "suit everyone",
+    "Does Friday suit you?",
+    "it suits my budget",
+    "the menu suits everyone"
+   ],
+   "fam": [
+    [
+     "suitable",
+     "adjective",
+     "подходящий"
+    ],
+    [
+     "suitably",
+     "adverb",
+     "подходяще"
+    ]
+   ],
+   "nu": "suit = is convenient or good for a person. No preposition: suit you (not suit for you).",
+   "syn": [
+    [
+     "fit",
+     "the right size or matches criteria",
+     "подходить по размеру"
+    ],
+    [
+     "match",
+     "look good together",
+     "сочетаться"
+    ],
+    [
+     "work for",
+     "informal: Does 7 work for you?",
+     "подходить (по времени)"
+    ]
+   ],
+   "tip": "Does that suit you? = Is that convenient for you?"
+  },
+  "decent": {
+   "pos": "adjective",
+   "co": [
+    "a decent meal",
+    "decent prices",
+    "pretty decent",
+    "a decent place"
+   ],
+   "fam": [
+    [
+     "decently",
+     "adverb",
+     "прилично"
+    ]
+   ],
+   "nu": "Decent = good enough, not amazing. A positive but calm word.",
+   "syn": [
+    [
+     "good",
+     "more positive",
+     "хороший"
+    ],
+    [
+     "OK / fine",
+     "a bit less positive",
+     "нормальный"
+    ],
+    [
+     "excellent",
+     "much stronger",
+     "отличный"
+    ]
+   ],
+   "tip": "Pronunciation: /ˈdiːsnt/ – DEE-sent."
+  },
+  "good value": {
+   "pos": "phrase",
+   "co": [
+    "good value for money",
+    "really good value",
+    "not very good value"
+   ],
+   "fam": [
+    [
+     "value",
+     "noun / verb",
+     "ценность; ценить"
+    ],
+    [
+     "valuable",
+     "adjective",
+     "ценный"
+    ]
+   ],
+   "nu": "Good value = you get a lot for the money. It doesn't mean cheap.",
+   "syn": [
+    [
+     "cheap",
+     "low price, sometimes low quality",
+     "дешёвый"
+    ],
+    [
+     "reasonably priced",
+     "not expensive, neutral",
+     "по разумной цене"
+    ],
+    [
+     "overpriced",
+     "the opposite: too expensive for what you get",
+     "слишком дорого"
+    ]
+   ],
+   "tip": "The set menu is really good value."
+  },
+  "set menu": {
+   "pos": "noun",
+   "co": [
+    "a set menu",
+    "a three-course set menu",
+    "the lunch set menu"
+   ],
+   "fam": [
+    [
+     "menu",
+     "noun",
+     "меню"
+    ]
+   ],
+   "nu": "A set menu has fixed dishes for a fixed price.",
+   "syn": [
+    [
+     "à la carte",
+     "you choose each dish from the menu",
+     "по меню"
+    ],
+    [
+     "business lunch",
+     "a set lunch on weekdays",
+     "бизнес-ланч"
+    ],
+    [
+     "tasting menu",
+     "many small dishes, expensive",
+     "дегустационное меню"
+    ]
+   ],
+   "tip": "They do a great set menu at lunchtime."
+  },
+  "fancy doing": {
+   "pos": "verb",
+   "co": [
+    "Do you fancy going out?",
+    "I fancy a coffee.",
+    "I don't fancy cooking tonight."
+   ],
+   "fam": [
+    [
+     "fancy",
+     "adjective",
+     "шикарный, дорогой"
+    ]
+   ],
+   "nu": "British, informal. fancy + -ing or + noun. Also an adjective: a fancy restaurant = expensive and elegant.",
+   "syn": [
+    [
+     "feel like + -ing",
+     "very close: I feel like going out",
+     "хотеться"
+    ],
+    [
+     "would like to",
+     "more polite and neutral",
+     "хотела бы"
+    ],
+    [
+     "be up for",
+     "informal: Are you up for it?",
+     "быть не против"
+    ]
+   ],
+   "tip": "fancy + going, not fancy to go."
+  },
+  "spicy food": {
+   "pos": "noun",
+   "co": [
+    "I can't eat spicy food",
+    "very spicy",
+    "mild or spicy?"
+   ],
+   "fam": [
+    [
+     "spice",
+     "noun",
+     "специя"
+    ],
+    [
+     "spiciness",
+     "noun",
+     "острота"
+    ]
+   ],
+   "nu": "Spicy = hot (chilli). Hot can also mean temperature, so spicy is clearer.",
+   "syn": [
+    [
+     "hot",
+     "spicy, but can also mean temperature",
+     "острый / горячий"
+    ],
+    [
+     "mild",
+     "not spicy",
+     "неострый"
+    ],
+    [
+     "seasoned",
+     "with spices or salt, not necessarily hot",
+     "приправленный"
+    ]
+   ],
+   "tip": "Is it very spicy? I prefer mild food."
+  },
+  "outdoor heaters": {
+   "pos": "noun, plural",
+   "co": [
+    "outdoor heaters on the terrace",
+    "warm under the heaters"
+   ],
+   "fam": [
+    [
+     "heat",
+     "verb / noun",
+     "греть; тепло"
+    ],
+    [
+     "heating",
+     "noun",
+     "отопление"
+    ]
+   ],
+   "nu": "Heaters on a terrace let you sit outside when it's cold.",
+   "syn": [
+    [
+     "heating",
+     "the system inside a building",
+     "отопление"
+    ],
+    [
+     "blankets",
+     "some cafés give them outside",
+     "пледы"
+    ]
+   ],
+   "tip": "They have outdoor heaters, so you can sit outside in winter."
+  },
+  "top quality": {
+   "pos": "adjective / noun",
+   "co": [
+    "top-quality ingredients",
+    "top quality food",
+    "high quality"
+   ],
+   "fam": [
+    [
+     "quality",
+     "noun",
+     "качество"
+    ],
+    [
+     "qualitative",
+     "adjective",
+     "качественный (о методе)"
+    ]
+   ],
+   "nu": "Before a noun use a hyphen: top-quality ingredients.",
+   "syn": [
+    [
+     "high quality",
+     "very close, more neutral",
+     "высокого качества"
+    ],
+    [
+     "first-class",
+     "excellent, about service too",
+     "первоклассный"
+    ],
+    [
+     "low quality",
+     "the opposite",
+     "низкого качества"
+    ]
+   ],
+   "tip": "They use top-quality, local ingredients."
+  },
+  "delicious": {
+   "pos": "adjective",
+   "co": [
+    "absolutely delicious",
+    "a delicious meal",
+    "It smells delicious."
+   ],
+   "fam": [
+    [
+     "deliciously",
+     "adverb",
+     "восхитительно"
+    ]
+   ],
+   "nu": "Delicious is already very strong: say absolutely delicious, not very delicious.",
+   "syn": [
+    [
+     "tasty",
+     "good, a bit less strong",
+     "вкусный"
+    ],
+    [
+     "yummy",
+     "informal, with friends or kids",
+     "вкусненько"
+    ],
+    [
+     "tasteless",
+     "the opposite: no taste",
+     "безвкусный"
+    ]
+   ],
+   "tip": "Pronunciation: /dɪˈlɪʃəs/."
+  },
+  "wait ages to be served": {
+   "pos": "phrase",
+   "co": [
+    "wait ages for the food",
+    "we waited ages to be served",
+    "it took ages"
+   ],
+   "fam": [
+    [
+     "age",
+     "noun",
+     "возраст; ages = очень долго"
+    ]
+   ],
+   "nu": "ages = a very long time, informal. Past: we waited ages.",
+   "syn": [
+    [
+     "wait for a long time",
+     "neutral",
+     "долго ждать"
+    ],
+    [
+     "it took forever",
+     "informal, very strong",
+     "это длилось вечность"
+    ],
+    [
+     "be served quickly",
+     "the opposite",
+     "быстро обслужили"
+    ]
+   ],
+   "tip": "We waited ages to be served. (no for before ages)"
+  },
+  "get the order wrong": {
+   "pos": "phrase",
+   "co": [
+    "they got our order wrong",
+    "get the bill wrong",
+    "get something right"
+   ],
+   "fam": [
+    [
+     "order",
+     "noun / verb",
+     "заказ; заказывать"
+    ],
+    [
+     "wrong",
+     "adjective",
+     "неправильный"
+    ]
+   ],
+   "nu": "get + something + wrong = make a mistake with it. Past: got.",
+   "syn": [
+    [
+     "mix up the order",
+     "confuse two orders",
+     "перепутать заказ"
+    ],
+    [
+     "bring the wrong dish",
+     "more specific",
+     "принести не то блюдо"
+    ],
+    [
+     "get it right",
+     "the opposite",
+     "сделать правильно"
+    ]
+   ],
+   "tip": "They got our order wrong, but they apologised."
+  },
+  "allergy": {
+   "pos": "noun",
+   "co": [
+    "have an allergy to nuts",
+    "a food allergy",
+    "a severe allergy"
+   ],
+   "fam": [
+    [
+     "allergic",
+     "adjective",
+     "аллергический"
+    ],
+    [
+     "allergen",
+     "noun",
+     "аллерген"
+    ]
+   ],
+   "nu": "an allergy TO something. Stress: ALlergy /ˈælədʒi/.",
+   "syn": [
+    [
+     "intolerance",
+     "the body can't digest it well, less dangerous",
+     "непереносимость"
+    ],
+    [
+     "sensitivity",
+     "a mild reaction",
+     "чувствительность"
+    ]
+   ],
+   "tip": "I have an allergy to nuts = I'm allergic to nuts."
+  },
+  "intolerance": {
+   "pos": "noun",
+   "co": [
+    "lactose intolerance",
+    "a gluten intolerance",
+    "food intolerances"
+   ],
+   "fam": [
+    [
+     "intolerant",
+     "adjective",
+     "с непереносимостью"
+    ],
+    [
+     "tolerate",
+     "verb",
+     "переносить"
+    ]
+   ],
+   "nu": "Intolerance = digestion problems, not the immune system.",
+   "syn": [
+    [
+     "allergy",
+     "the immune system reacts, can be dangerous",
+     "аллергия"
+    ],
+    [
+     "sensitivity",
+     "a mild problem",
+     "чувствительность"
+    ]
+   ],
+   "tip": "I have a lactose intolerance = I'm lactose intolerant."
+  },
+  "plenty of choice": {
+   "pos": "phrase",
+   "co": [
+    "plenty of choice for vegetarians",
+    "there's plenty of choice",
+    "not much choice"
+   ],
+   "fam": [
+    [
+     "choose",
+     "verb",
+     "выбирать"
+    ],
+    [
+     "choice",
+     "noun",
+     "выбор"
+    ]
+   ],
+   "nu": "plenty of = a lot of, enough or more. Don't forget OF.",
+   "syn": [
+    [
+     "a wide choice",
+     "a lot of options, a bit more formal",
+     "широкий выбор"
+    ],
+    [
+     "lots of options",
+     "informal",
+     "много вариантов"
+    ],
+    [
+     "limited choice",
+     "the opposite",
+     "ограниченный выбор"
+    ]
+   ],
+   "tip": "plenty OF choice, not plenty choice."
+  },
+  "book in advance": {
+   "pos": "phrase",
+   "co": [
+    "book a table in advance",
+    "you need to book in advance",
+    "book two weeks in advance"
+   ],
+   "fam": [
+    [
+     "booking",
+     "noun",
+     "бронь"
+    ],
+    [
+     "advance",
+     "noun",
+     "in advance = заранее"
+    ]
+   ],
+   "nu": "in advance = before the day.",
+   "syn": [
+    [
+     "book ahead",
+     "the same, informal",
+     "бронировать заранее"
+    ],
+    [
+     "reserve",
+     "more formal",
+     "резервировать"
+    ],
+    [
+     "walk in",
+     "go without booking",
+     "прийти без брони"
+    ]
+   ],
+   "tip": "It's always packed, so book in advance."
+  },
+  "put up the prices": {
+   "pos": "phrasal verb",
+   "co": [
+    "they've put up the prices",
+    "put prices up again",
+    "prices have gone up"
+   ],
+   "fam": [
+    [
+     "price",
+     "noun",
+     "цена"
+    ],
+    [
+     "pricey",
+     "adjective, informal",
+     "дороговатый"
+    ]
+   ],
+   "nu": "put up prices = the restaurant makes them higher. Prices go up (no object).",
+   "syn": [
+    [
+     "raise prices",
+     "more formal",
+     "повысить цены"
+    ],
+    [
+     "prices go up",
+     "the prices themselves",
+     "цены растут"
+    ],
+    [
+     "bring prices down",
+     "the opposite",
+     "снизить цены"
+    ]
+   ],
+   "tip": "They had put up the prices, so it wasn't good value any more."
+  },
+  "food diary": {
+   "pos": "noun",
+   "co": [
+    "keep a food diary",
+    "write in your food diary",
+    "a two-week food diary"
+   ],
+   "fam": [
+    [
+     "diary",
+     "noun",
+     "дневник"
+    ]
+   ],
+   "nu": "keep a diary (not write a diary, when you mean every day).",
+   "syn": [
+    [
+     "food log",
+     "the same, often in an app",
+     "журнал питания"
+    ],
+    [
+     "meal tracker",
+     "an app that counts what you eat",
+     "трекер питания"
+    ]
+   ],
+   "tip": "Pronunciation: diary /ˈdaɪəri/, not dairy."
+  },
+  "meal plan": {
+   "pos": "noun",
+   "co": [
+    "make a meal plan",
+    "a weekly meal plan",
+    "stick to the meal plan",
+    "a personal meal plan"
+   ],
+   "fam": [
+    [
+     "meal",
+     "noun",
+     "приём пищи"
+    ],
+    [
+     "plan",
+     "verb",
+     "планировать"
+    ]
+   ],
+   "nu": "stick to a plan = follow it.",
+   "syn": [
+    [
+     "diet",
+     "what someone eats; also a weight-loss plan",
+     "рацион / диета"
+    ],
+    [
+     "menu for the week",
+     "informal",
+     "меню на неделю"
+    ],
+    [
+     "meal prep",
+     "cooking the meals in advance",
+     "заготовка еды"
+    ]
+   ],
+   "tip": "I make a personal meal plan for each client."
+  },
+  "protein bar": {
+   "pos": "noun",
+   "co": [
+    "a protein bar",
+    "high-protein snacks",
+    "full of sugar"
+   ],
+   "fam": [
+    [
+     "protein",
+     "noun",
+     "белок"
+    ]
+   ],
+   "nu": "Many protein bars are high in protein but also full of sugar.",
+   "syn": [
+    [
+     "snack bar",
+     "any bar for a snack",
+     "батончик"
+    ],
+    [
+     "energy bar",
+     "more carbs, for sport",
+     "энергетический батончик"
+    ]
+   ],
+   "tip": "Pronunciation: protein /ˈprəʊtiːn/ – PRO-teen."
+  },
+  "sugar cravings": {
+   "pos": "noun, plural",
+   "co": [
+    "have sugar cravings",
+    "fight sugar cravings",
+    "late-night cravings"
+   ],
+   "fam": [
+    [
+     "crave",
+     "verb",
+     "очень хотеть"
+    ],
+    [
+     "craving",
+     "noun",
+     "тяга"
+    ]
+   ],
+   "nu": "a craving FOR something: a craving for chocolate.",
+   "syn": [
+    [
+     "a sweet tooth",
+     "you like sweet food in general",
+     "сладкоежка"
+    ],
+    [
+     "hunger",
+     "real need for food",
+     "голод"
+    ],
+    [
+     "comfort eating",
+     "eating because of emotions",
+     "заедание эмоций"
+    ]
+   ],
+   "tip": "Protein at breakfast helps with sugar cravings."
+  },
+  "health check": {
+   "pos": "noun",
+   "co": [
+    "have a health check",
+    "a regular health check",
+    "a full health check-up"
+   ],
+   "fam": [
+    [
+     "healthy",
+     "adjective",
+     "здоровый"
+    ],
+    [
+     "check-up",
+     "noun",
+     "осмотр"
+    ]
+   ],
+   "nu": "A health check is a medical examination to see if everything is OK.",
+   "syn": [
+    [
+     "check-up",
+     "the same, very common",
+     "осмотр"
+    ],
+    [
+     "blood test",
+     "one part of a health check",
+     "анализ крови"
+    ]
+   ],
+   "tip": "I always ask new clients when they last had a health check."
+  },
+  "lunch box": {
+   "pos": "noun",
+   "co": [
+    "pack a lunch box",
+    "a healthy lunch box",
+    "take a lunch box to work"
+   ],
+   "fam": [
+    [
+     "lunch",
+     "noun",
+     "обед"
+    ],
+    [
+     "packed lunch",
+     "noun",
+     "еда с собой"
+    ]
+   ],
+   "nu": "A salad bowl rule again: a lunch box is the box, a box of lunch is not natural.",
+   "syn": [
+    [
+     "packed lunch",
+     "the food you take with you",
+     "еда с собой"
+    ],
+    [
+     "meal prep container",
+     "a box for prepared meals",
+     "контейнер"
+    ]
+   ],
+   "tip": "Lunch box ideas are a great topic for your Instagram."
+  },
+  "fad diet": {
+   "pos": "noun",
+   "co": [
+    "follow a fad diet",
+    "the latest fad diet",
+    "fad diets don't work"
+   ],
+   "fam": [
+    [
+     "fad",
+     "noun",
+     "мода, кратковременное увлечение"
+    ]
+   ],
+   "nu": "A fad diet is popular for a short time and usually promises fast results.",
+   "syn": [
+    [
+     "crash diet",
+     "eating very little to lose weight fast",
+     "жёсткая диета"
+    ],
+    [
+     "trend",
+     "something popular now, not always bad",
+     "тренд"
+    ],
+    [
+     "balanced diet",
+     "the opposite: healthy and normal",
+     "сбалансированное питание"
+    ]
+   ],
+   "tip": "I never sell a miracle: fad diets don't work long-term."
+  },
+  "check the source": {
+   "pos": "phrase",
+   "co": [
+    "always check the source",
+    "a reliable source",
+    "check the facts"
+   ],
+   "fam": [
+    [
+     "source",
+     "noun",
+     "источник"
+    ],
+    [
+     "reliable",
+     "adjective",
+     "надёжный"
+    ]
+   ],
+   "nu": "Before you share health advice, check who wrote it and where it comes from.",
+   "syn": [
+    [
+     "fact-check",
+     "check if the information is true",
+     "проверить факты"
+    ],
+    [
+     "do your research",
+     "look for information yourself",
+     "изучить вопрос"
+    ]
+   ],
+   "tip": "A good coach always checks the source before sharing a study."
+  },
+  "go viral": {
+   "pos": "phrase",
+   "co": [
+    "a video that went viral",
+    "go viral on TikTok",
+    "a viral post"
+   ],
+   "fam": [
+    [
+     "viral",
+     "adjective",
+     "вирусный"
+    ],
+    [
+     "virus",
+     "noun",
+     "вирус"
+    ]
+   ],
+   "nu": "go viral = spread very fast online. Past: went viral.",
+   "syn": [
+    [
+     "trend",
+     "be popular for a short time",
+     "быть в тренде"
+    ],
+    [
+     "spread fast",
+     "neutral",
+     "быстро распространяться"
+    ]
+   ],
+   "tip": "Many diet myths go viral because they promise fast results."
+  },
+  "choose the right one for a client": {
+   "pos": "phrase",
+   "co": [
+    "choose the right programme",
+    "the right one for you",
+    "pick the best option"
+   ],
+   "fam": [
+    [
+     "choice",
+     "noun",
+     "выбор"
+    ],
+    [
+     "choose",
+     "verb",
+     "выбирать (chose, chosen)"
+    ]
+   ],
+   "nu": "the right one = the correct option for this person.",
+   "syn": [
+    [
+     "pick",
+     "informal choose",
+     "выбрать"
+    ],
+    [
+     "select",
+     "more formal",
+     "отобрать"
+    ],
+    [
+     "tailor",
+     "make it fit one person",
+     "подобрать индивидуально"
+    ]
+   ],
+   "tip": "Past: I chose /tʃəʊz/ the right plan for her."
+  },
+  "explain a choice": {
+   "pos": "phrase",
+   "co": [
+    "explain your choice",
+    "explain why",
+    "give a reason"
+   ],
+   "fam": [
+    [
+     "explanation",
+     "noun",
+     "объяснение"
+    ]
+   ],
+   "nu": "explain something TO someone: explain it to a client (not explain a client).",
+   "syn": [
+    [
+     "justify",
+     "give strong reasons, more formal",
+     "обосновать"
+    ],
+    [
+     "give a reason",
+     "simple and neutral",
+     "объяснить причину"
+    ]
+   ],
+   "tip": "explain TO me, not explain me."
+  },
+  "run a workshop": {
+   "pos": "phrase",
+   "co": [
+    "run a workshop on healthy eating",
+    "run a group class",
+    "run a webinar"
+   ],
+   "fam": [
+    [
+     "work",
+     "noun",
+     "работа"
+    ],
+    [
+     "shop",
+     "noun",
+     "мастерская"
+    ]
+   ],
+   "nu": "run = organise and lead an event or business.",
+   "syn": [
+    [
+     "hold a workshop",
+     "more formal",
+     "проводить семинар"
+    ],
+    [
+     "give a talk",
+     "speak to an audience, less interactive",
+     "выступить с докладом"
+    ],
+    [
+     "host",
+     "organise and welcome people",
+     "провести, быть ведущей"
+    ]
+   ],
+   "tip": "I'd like to run a workshop on reading food labels."
+  },
+  "group class": {
+   "pos": "noun",
+   "co": [
+    "a group class",
+    "join a group class",
+    "one-to-one or group classes"
+   ],
+   "fam": [
+    [
+     "group",
+     "noun / verb",
+     "группа; группировать"
+    ]
+   ],
+   "nu": "The opposite is one-to-one (individual).",
+   "syn": [
+    [
+     "one-to-one session",
+     "with one client",
+     "индивидуальная сессия"
+    ],
+    [
+     "workshop",
+     "a practical class, often one time",
+     "мастер-класс"
+    ],
+    [
+     "course",
+     "several classes",
+     "курс"
+    ]
+   ],
+   "tip": "I offer one-to-one sessions and group classes."
+  },
+  "no app can copy": {
+   "pos": "phrase",
+   "co": [
+    "no app can copy that",
+    "an app can't replace a coach",
+    "the human touch"
+   ],
+   "fam": [
+    [
+     "copy",
+     "verb / noun",
+     "копировать; копия"
+    ]
+   ],
+   "nu": "no + noun + can = not one … can. Strong way to say what makes you special.",
+   "syn": [
+    [
+     "no app can replace",
+     "very close",
+     "ни одно приложение не заменит"
+    ],
+    [
+     "the human touch",
+     "personal care that machines don't give",
+     "человеческий подход"
+    ]
+   ],
+   "tip": "I know my clients personally. No app can copy that."
+  },
+  "never sell a miracle": {
+   "pos": "phrase",
+   "co": [
+    "never sell a miracle",
+    "a miracle cure",
+    "promise quick results"
+   ],
+   "fam": [
+    [
+     "miracle",
+     "noun",
+     "чудо"
+    ],
+    [
+     "miraculous",
+     "adjective",
+     "чудесный"
+    ]
+   ],
+   "nu": "sell a miracle = promise impossible results to get clients.",
+   "syn": [
+    [
+     "overpromise",
+     "promise more than you can do",
+     "обещать слишком много"
+    ],
+    [
+     "be honest",
+     "tell the truth about results",
+     "быть честной"
+    ],
+    [
+     "a quick fix",
+     "an easy, fast solution that doesn't last",
+     "быстрое решение"
+    ]
+   ],
+   "tip": "My rule: I never sell a miracle. Real change takes time."
+  },
+  "stop replying": {
+   "pos": "phrase",
+   "co": [
+    "stop replying to messages",
+    "clients stop replying",
+    "reply to a message"
+   ],
+   "fam": [
+    [
+     "reply",
+     "verb / noun",
+     "отвечать; ответ"
+    ]
+   ],
+   "nu": "stop + -ing = not do it any more. reply TO someone.",
+   "syn": [
+    [
+     "ghost someone",
+     "informal: suddenly stop all contact",
+     "игнорировать, пропасть"
+    ],
+    [
+     "not answer",
+     "neutral",
+     "не отвечать"
+    ],
+    [
+     "stop to reply",
+     "different meaning: stop in order to reply",
+     "остановиться, чтобы ответить"
+    ]
+   ],
+   "tip": "stop replying (no more replies) ≠ stop to reply."
+  },
+  "change your habits": {
+   "pos": "phrase",
+   "co": [
+    "change your eating habits",
+    "break a bad habit",
+    "build healthy habits"
+   ],
+   "fam": [
+    [
+     "habit",
+     "noun",
+     "привычка"
+    ],
+    [
+     "habitual",
+     "adjective",
+     "привычный"
+    ]
+   ],
+   "nu": "You break a bad habit and build or form a good one.",
+   "syn": [
+    [
+     "routine",
+     "what you do every day",
+     "распорядок"
+    ],
+    [
+     "lifestyle",
+     "the way you live in general",
+     "образ жизни"
+    ],
+    [
+     "break a habit",
+     "stop a bad habit",
+     "избавиться от привычки"
+    ]
+   ],
+   "tip": "It takes time to change your habits, so we go step by step."
+  },
+  "person behind the certificates": {
+   "pos": "phrase",
+   "co": [
+    "the person behind the brand",
+    "behind the scenes",
+    "more than certificates"
+   ],
+   "fam": [
+    [
+     "certificate",
+     "noun",
+     "сертификат"
+    ],
+    [
+     "certified",
+     "adjective",
+     "сертифицированный"
+    ]
+   ],
+   "nu": "the person behind … = the real human, not only the qualifications.",
+   "syn": [
+    [
+     "qualifications",
+     "certificates and diplomas",
+     "квалификация"
+    ],
+    [
+     "credentials",
+     "proof that you are qualified, formal",
+     "регалии"
+    ],
+    [
+     "personality",
+     "what kind of person you are",
+     "личность"
+    ]
+   ],
+   "tip": "Clients choose the person behind the certificates."
+  },
+  "active listening": {
+   "pos": "noun",
+   "co": [
+    "practise active listening",
+    "active listening skills",
+    "show you are listening"
+   ],
+   "fam": [
+    [
+     "listen",
+     "verb",
+     "слушать"
+    ],
+    [
+     "listener",
+     "noun",
+     "слушатель"
+    ]
+   ],
+   "nu": "Active listening = you really focus, ask questions and repeat back what the person says.",
+   "syn": [
+    [
+     "hearing",
+     "just noticing sounds, passive",
+     "слышать"
+    ],
+    [
+     "empathy",
+     "understanding feelings",
+     "эмпатия"
+    ],
+    [
+     "paraphrase",
+     "repeat in your own words",
+     "перефразировать"
+    ]
+   ],
+   "tip": "So what you're saying is … is a typical active listening phrase."
+  },
+  "empathy": {
+   "pos": "noun",
+   "co": [
+    "show empathy",
+    "empathy for clients",
+    "lack of empathy"
+   ],
+   "fam": [
+    [
+     "empathetic",
+     "adjective",
+     "эмпатичный"
+    ],
+    [
+     "empathise",
+     "verb",
+     "сопереживать"
+    ]
+   ],
+   "nu": "Empathy = you understand how the other person feels.",
+   "syn": [
+    [
+     "sympathy",
+     "you feel sorry for someone",
+     "сочувствие"
+    ],
+    [
+     "compassion",
+     "you want to help someone who suffers",
+     "сострадание"
+    ],
+    [
+     "understanding",
+     "general word, softer",
+     "понимание"
+    ]
+   ],
+   "tip": "empathy (I understand you) ≠ sympathy (I'm sorry for you)."
+  },
+  "setting boundaries": {
+   "pos": "noun",
+   "co": [
+    "set boundaries with clients",
+    "healthy boundaries",
+    "respect boundaries"
+   ],
+   "fam": [
+    [
+     "boundary",
+     "noun",
+     "граница"
+    ],
+    [
+     "set",
+     "verb",
+     "устанавливать (set, set)"
+    ]
+   ],
+   "nu": "Setting boundaries = saying what you will and won't do, e.g. no messages at night.",
+   "syn": [
+    [
+     "limits",
+     "what is OK and not OK",
+     "рамки"
+    ],
+    [
+     "rules",
+     "stricter, more formal",
+     "правила"
+    ],
+    [
+     "say no",
+     "the simple action",
+     "отказать"
+    ]
+   ],
+   "tip": "I don't reply to messages after 8 pm. That's my boundary."
+  },
+  "service description": {
+   "pos": "noun",
+   "co": [
+    "write a service description",
+    "a clear service description",
+    "on your website"
+   ],
+   "fam": [
+    [
+     "describe",
+     "verb",
+     "описывать"
+    ],
+    [
+     "description",
+     "noun",
+     "описание"
+    ]
+   ],
+   "nu": "A service description says what the client gets, how long and for what price.",
+   "syn": [
+    [
+     "offer",
+     "what you offer clients",
+     "предложение"
+    ],
+    [
+     "package",
+     "a set of services for one price",
+     "пакет услуг"
+    ],
+    [
+     "price list",
+     "only the prices",
+     "прайс"
+    ]
+   ],
+   "tip": "A good service description answers: what, how long, how much, for whom."
+  },
+  "wait for ages": {
+   "pos": "phrase",
+   "co": [
+    "wait for ages",
+    "we waited ages",
+    "it took ages"
+   ],
+   "fam": [
+    [
+     "age",
+     "noun",
+     "возраст; ages = очень долго"
+    ]
+   ],
+   "nu": "wait (for) ages = wait a very long time. Both with and without for are OK.",
+   "syn": [
+    [
+     "wait for a long time",
+     "neutral",
+     "долго ждать"
+    ],
+    [
+     "it took forever",
+     "informal, stronger",
+     "длилось вечность"
+    ]
+   ],
+   "tip": "We waited for ages, and then they got the order wrong."
+  },
+  "good value for money": {
+   "pos": "phrase",
+   "co": [
+    "good value for money",
+    "great value",
+    "not good value"
+   ],
+   "fam": [
+    [
+     "value",
+     "noun",
+     "ценность"
+    ],
+    [
+     "valuable",
+     "adjective",
+     "ценный"
+    ]
+   ],
+   "nu": "good value = you get a lot for the price, not just cheap.",
+   "syn": [
+    [
+     "reasonably priced",
+     "not expensive",
+     "по разумной цене"
+    ],
+    [
+     "a bargain",
+     "very cheap for the quality",
+     "выгодная покупка"
+    ],
+    [
+     "overpriced",
+     "too expensive",
+     "завышенная цена"
+    ]
+   ],
+   "tip": "It's not cheap, but it's good value for money."
+  },
+  "reasonably priced": {
+   "pos": "adjective",
+   "co": [
+    "reasonably priced food",
+    "very reasonably priced",
+    "fairly priced"
+   ],
+   "fam": [
+    [
+     "reasonable",
+     "adjective",
+     "разумный"
+    ],
+    [
+     "price",
+     "noun",
+     "цена"
+    ]
+   ],
+   "nu": "Reasonably priced = not too expensive, a fair price.",
+   "syn": [
+    [
+     "affordable",
+     "most people can pay for it",
+     "доступный"
+    ],
+    [
+     "cheap",
+     "low price, can sound negative",
+     "дешёвый"
+    ],
+    [
+     "pricey",
+     "informal: quite expensive",
+     "дороговато"
+    ]
+   ],
+   "tip": "The café is small but reasonably priced."
+  },
+  "fancy ing": {
+   "pos": "verb",
+   "co": [
+    "Do you fancy going out?",
+    "I fancy trying it.",
+    "I don't fancy cooking."
+   ],
+   "fam": [
+    [
+     "fancy",
+     "adjective",
+     "шикарный"
+    ]
+   ],
+   "nu": "British, informal: fancy + -ing or + noun.",
+   "syn": [
+    [
+     "feel like + -ing",
+     "very close",
+     "хотеться"
+    ],
+    [
+     "would like to",
+     "more polite",
+     "хотела бы"
+    ]
+   ],
+   "tip": "Do you fancy trying the new sushi place?"
+  },
+  "fit": {
+   "pos": "verb",
+   "co": [
+    "fit the criteria",
+    "these jeans fit me",
+    "fit into my schedule"
+   ],
+   "fam": [
+    [
+     "fitting",
+     "noun",
+     "примерка"
+    ],
+    [
+     "fit",
+     "adjective",
+     "в хорошей форме"
+    ]
+   ],
+   "nu": "fit = the right size or shape, or matches the criteria.",
+   "syn": [
+    [
+     "suit",
+     "is convenient or looks good on you",
+     "подходить, идти"
+    ],
+    [
+     "match",
+     "look good together",
+     "сочетаться"
+    ]
+   ],
+   "tip": "The dress fits (size) and suits you (looks good)."
+  },
+  "suit": {
+   "pos": "verb",
+   "co": [
+    "Does Monday suit you?",
+    "it suits my budget",
+    "red suits you"
+   ],
+   "fam": [
+    [
+     "suitable",
+     "adjective",
+     "подходящий"
+    ]
+   ],
+   "nu": "suit = convenient for you or looks good on you. No preposition: suit you.",
+   "syn": [
+    [
+     "fit",
+     "the right size",
+     "подходить по размеру"
+    ],
+    [
+     "match",
+     "go well together",
+     "сочетаться"
+    ],
+    [
+     "work for",
+     "informal for time",
+     "подходить по времени"
+    ]
+   ],
+   "tip": "Does that suit you? — Yes, that works for me."
+  },
+  "match": {
+   "pos": "verb",
+   "co": [
+    "the colours match",
+    "match your style",
+    "match the description"
+   ],
+   "fam": [
+    [
+     "matching",
+     "adjective",
+     "подходящий, в тон"
+    ],
+    [
+     "match",
+     "noun",
+     "матч; пара"
+    ]
+   ],
+   "nu": "match = two things go well together or are the same.",
+   "syn": [
+    [
+     "go with",
+     "informal: this sauce goes with fish",
+     "сочетаться"
+    ],
+    [
+     "suit",
+     "good for a person",
+     "подходить человеку"
+    ],
+    [
+     "fit",
+     "the right size",
+     "подходить по размеру"
+    ]
+   ],
+   "tip": "Things match each other; things suit people."
+  },
+  "starch": {
+   "pos": "noun",
+   "co": [
+    "foods high in starch",
+    "starchy vegetables",
+    "potato starch"
+   ],
+   "fam": [
+    [
+     "starchy",
+     "adjective",
+     "крахмалистый"
+    ]
+   ],
+   "nu": "Starch is a type of carbohydrate: in potatoes, rice, bread.",
+   "syn": [
+    [
+     "carbs",
+     "informal word for carbohydrates",
+     "углеводы"
+    ],
+    [
+     "sugar",
+     "a simple carbohydrate",
+     "сахар"
+    ]
+   ],
+   "tip": "Potatoes are starchy, so watch the portion size."
+  },
+  "preservatives": {
+   "pos": "noun, plural",
+   "co": [
+    "no preservatives",
+    "full of preservatives",
+    "artificial preservatives"
+   ],
+   "fam": [
+    [
+     "preserve",
+     "verb",
+     "сохранять, консервировать"
+    ],
+    [
+     "preservation",
+     "noun",
+     "консервирование"
+    ]
+   ],
+   "nu": "Preservatives keep food fresh for longer.",
+   "syn": [
+    [
+     "additives",
+     "anything added: colours, flavours, preservatives",
+     "добавки"
+    ],
+    [
+     "E-numbers",
+     "codes for additives on European labels",
+     "E-добавки"
+    ],
+    [
+     "natural",
+     "without added chemicals",
+     "натуральный"
+    ]
+   ],
+   "tip": "Careful: preservative ≠ condom in other languages; in English it's only for food."
+  },
+  "farmed fish": {
+   "pos": "noun",
+   "co": [
+    "farmed salmon",
+    "wild or farmed?",
+    "fish farm"
+   ],
+   "fam": [
+    [
+     "farm",
+     "noun / verb",
+     "ферма; выращивать"
+    ],
+    [
+     "farmer",
+     "noun",
+     "фермер"
+    ]
+   ],
+   "nu": "Farmed fish grows on a fish farm; wild fish is caught in the sea.",
+   "syn": [
+    [
+     "wild fish",
+     "from the sea or a river",
+     "дикая рыба"
+    ],
+    [
+     "sustainable",
+     "doesn't hurt the environment",
+     "экологичный"
+    ]
+   ],
+   "tip": "Is this salmon wild or farmed?"
+  },
+  "full of calories": {
+   "pos": "phrase",
+   "co": [
+    "full of calories",
+    "high in calories",
+    "low-calorie"
+   ],
+   "fam": [
+    [
+     "calorie",
+     "noun",
+     "калория"
+    ],
+    [
+     "calorific",
+     "adjective",
+     "калорийный (formal)"
+    ]
+   ],
+   "nu": "full of = a lot, often negative. high in calories is more neutral.",
+   "syn": [
+    [
+     "high in calories",
+     "neutral",
+     "высококалорийный"
+    ],
+    [
+     "filling",
+     "makes you full",
+     "сытный"
+    ],
+    [
+     "low in calories",
+     "the opposite",
+     "низкокалорийный"
+    ]
+   ],
+   "tip": "Smoothies look healthy, but many are full of calories."
+  },
+  "guilty pleasure": {
+   "pos": "noun",
+   "co": [
+    "my guilty pleasure",
+    "a little guilty pleasure",
+    "guilty pleasures"
+   ],
+   "fam": [
+    [
+     "guilt",
+     "noun",
+     "вина"
+    ],
+    [
+     "guilty",
+     "adjective",
+     "виноватый"
+    ],
+    [
+     "pleasure",
+     "noun",
+     "удовольствие"
+    ]
+   ],
+   "nu": "Something you enjoy but feel a bit bad about.",
+   "syn": [
+    [
+     "a treat",
+     "something nice you allow yourself",
+     "угощение, награда"
+    ],
+    [
+     "indulge",
+     "allow yourself something nice",
+     "побаловать себя"
+    ],
+    [
+     "a weakness",
+     "I have a weakness for chocolate",
+     "слабость"
+    ]
+   ],
+   "tip": "Chocolate is my guilty pleasure."
+  },
+  "herring": {
+   "pos": "noun",
+   "co": [
+    "pickled herring",
+    "herring is rich in omega-3",
+    "smoked herring"
+   ],
+   "fam": [],
+   "nu": "Herring is an oily fish, rich in omega-3 and cheap.",
+   "syn": [
+    [
+     "oily fish",
+     "herring, salmon, mackerel",
+     "жирная рыба"
+    ],
+    [
+     "mackerel",
+     "another oily fish",
+     "скумбрия"
+    ]
+   ],
+   "tip": "Herring is rich in omega-3."
+  },
+  "salmon": {
+   "pos": "noun",
+   "co": [
+    "grilled salmon",
+    "smoked salmon",
+    "wild salmon"
+   ],
+   "fam": [],
+   "nu": "The l is silent: /ˈsæmən/.",
+   "syn": [
+    [
+     "trout",
+     "a similar fish, smaller",
+     "форель"
+    ],
+    [
+     "oily fish",
+     "group of fish rich in omega-3",
+     "жирная рыба"
+    ]
+   ],
+   "tip": "Pronunciation: SAM-un, no L."
+  },
+  "tuna": {
+   "pos": "noun",
+   "co": [
+    "tinned tuna",
+    "a tuna salad",
+    "fresh tuna steak"
+   ],
+   "fam": [],
+   "nu": "British /ˈtjuːnə/, American /ˈtuːnə/.",
+   "syn": [
+    [
+     "tinned fish",
+     "fish in a can",
+     "рыбные консервы"
+    ],
+    [
+     "salmon",
+     "another popular fish",
+     "лосось"
+    ]
+   ],
+   "tip": "Tinned tuna is a cheap source of protein."
+  },
+  "seagull": {
+   "pos": "noun",
+   "co": [
+    "a seagull stole my sandwich",
+    "seagulls on the beach"
+   ],
+   "fam": [
+    [
+     "sea",
+     "noun",
+     "море"
+    ],
+    [
+     "gull",
+     "noun",
+     "чайка"
+    ]
+   ],
+   "nu": "Often just gull. They steal food at the seaside.",
+   "syn": [
+    [
+     "gull",
+     "the shorter word",
+     "чайка"
+    ],
+    [
+     "pigeon",
+     "the city bird",
+     "голубь"
+    ]
+   ],
+   "tip": "A seagull stole my chips!"
+  },
+  "greasy": {
+   "pos": "adjective",
+   "co": [
+    "greasy food",
+    "a greasy breakfast",
+    "greasy chips"
+   ],
+   "fam": [
+    [
+     "grease",
+     "noun",
+     "жир, смазка"
+    ]
+   ],
+   "nu": "Greasy = too much oil, negative.",
+   "syn": [
+    [
+     "fatty",
+     "contains a lot of fat, neutral",
+     "жирный"
+    ],
+    [
+     "rich",
+     "a lot of butter or cream",
+     "жирный, сытный"
+    ],
+    [
+     "oily",
+     "with oil, neutral or negative",
+     "масляный"
+    ]
+   ],
+   "tip": "The chips were cold and greasy."
+  },
+  "take over": {
+   "pos": "phrasal verb",
+   "co": [
+    "take over a client",
+    "take over from someone",
+    "take over the project"
+   ],
+   "fam": [
+    [
+     "takeover",
+     "noun",
+     "поглощение, перехват"
+    ]
+   ],
+   "nu": "take over = start doing something that someone else did before. Past: took over.",
+   "syn": [
+    [
+     "replace",
+     "take someone's place",
+     "заменить"
+    ],
+    [
+     "substitute for",
+     "do it for a short time instead of someone",
+     "подменить"
+    ],
+    [
+     "step in",
+     "help when there is a problem",
+     "вмешаться, подхватить"
+    ]
+   ],
+   "tip": "I took over her clients when she went on holiday."
+  },
+  "substitute for someone": {
+   "pos": "verb",
+   "co": [
+    "substitute for a colleague",
+    "a substitute teacher",
+    "substitute sugar with honey"
+   ],
+   "fam": [
+    [
+     "substitute",
+     "noun",
+     "замена, заменитель"
+    ],
+    [
+     "substitution",
+     "noun",
+     "замена"
+    ]
+   ],
+   "nu": "substitute FOR someone = do their job for a short time.",
+   "syn": [
+    [
+     "cover for",
+     "informal, very common",
+     "подменить"
+    ],
+    [
+     "replace",
+     "often permanent",
+     "заменить"
+    ],
+    [
+     "take over",
+     "start doing it, often long-term",
+     "перенять"
+    ]
+   ],
+   "tip": "Can you cover for me on Friday? = substitute for me."
+  },
+  "do you want me to": {
+   "pos": "phrase",
+   "co": [
+    "Do you want me to send it?",
+    "Would you like me to help?",
+    "Shall I call you?"
+   ],
+   "fam": [],
+   "nu": "want + person + to + verb. Not: Do you want that I …",
+   "syn": [
+    [
+     "Would you like me to …?",
+     "more polite",
+     "Хотите, чтобы я …?"
+    ],
+    [
+     "Shall I …?",
+     "short British offer",
+     "Мне …?"
+    ]
+   ],
+   "tip": "Do you want me to make a meal plan for you?"
+  },
+  "i got used to doing": {
+   "pos": "phrase",
+   "co": [
+    "get used to waking up early",
+    "I'm used to it",
+    "get used to a new diet"
+   ],
+   "fam": [
+    [
+     "used to",
+     "adjective",
+     "привыкший"
+    ]
+   ],
+   "nu": "get used to + -ing = become familiar with it. used to + verb = a past habit.",
+   "syn": [
+    [
+     "be used to doing",
+     "already familiar",
+     "быть привыкшей"
+    ],
+    [
+     "used to do",
+     "what I did before, not now",
+     "раньше делала"
+    ],
+    [
+     "adapt to",
+     "more formal",
+     "адаптироваться"
+    ]
+   ],
+   "tip": "I got used to cooking at home. ≠ I used to cook at home."
+  },
+  "get qualified": {
+   "pos": "phrase",
+   "co": [
+    "get qualified as a nutritionist",
+    "fully qualified",
+    "a qualification in nutrition"
+   ],
+   "fam": [
+    [
+     "qualification",
+     "noun",
+     "квалификация, диплом"
+    ],
+    [
+     "qualify",
+     "verb",
+     "получить квалификацию"
+    ]
+   ],
+   "nu": "get qualified = finish training and get the official document.",
+   "syn": [
+    [
+     "get certified",
+     "get a certificate",
+     "получить сертификат"
+    ],
+    [
+     "graduate",
+     "finish a university or college",
+     "окончить"
+    ]
+   ],
+   "tip": "I got qualified as a nutrition coach in 2024."
+  },
+  "coaching and support": {
+   "pos": "noun",
+   "co": [
+    "ongoing coaching and support",
+    "emotional support",
+    "weekly coaching"
+   ],
+   "fam": [
+    [
+     "coach",
+     "noun / verb",
+     "тренер, коуч; тренировать"
+    ],
+    [
+     "supportive",
+     "adjective",
+     "поддерживающий"
+    ]
+   ],
+   "nu": "A common phrase in service descriptions.",
+   "syn": [
+    [
+     "guidance",
+     "advice on what to do",
+     "сопровождение, советы"
+    ],
+    [
+     "mentoring",
+     "an experienced person helps a less experienced one",
+     "наставничество"
+    ]
+   ],
+   "tip": "The programme includes a meal plan, coaching and support."
+  },
+  "personal approach": {
+   "pos": "noun",
+   "co": [
+    "take a personal approach",
+    "a personalised plan",
+    "an individual approach"
+   ],
+   "fam": [
+    [
+     "person",
+     "noun",
+     "человек"
+    ],
+    [
+     "personalise",
+     "verb",
+     "персонализировать"
+    ]
+   ],
+   "nu": "approach TO something: a personal approach to nutrition.",
+   "syn": [
+    [
+     "individual approach",
+     "very close",
+     "индивидуальный подход"
+    ],
+    [
+     "tailored",
+     "made for one person",
+     "индивидуально подобранный"
+    ],
+    [
+     "one-size-fits-all",
+     "the opposite",
+     "универсальный, для всех одинаковый"
+    ]
+   ],
+   "tip": "No one-size-fits-all diets: I take a personal approach."
+  },
+  "tackle a problem deal with people": {
+   "pos": "phrase",
+   "co": [
+    "tackle a problem",
+    "deal with difficult clients",
+    "deal with stress"
+   ],
+   "fam": [
+    [
+     "dealing",
+     "noun",
+     "отношения, дела"
+    ]
+   ],
+   "nu": "tackle = start working hard on a problem. deal with = handle a situation or person.",
+   "syn": [
+    [
+     "solve",
+     "find the answer",
+     "решить"
+    ],
+    [
+     "handle",
+     "manage a situation or person",
+     "справиться"
+    ],
+    [
+     "cope with",
+     "survive something difficult",
+     "справляться"
+    ]
+   ],
+   "tip": "tackle a problem; deal with people (not tackle people)."
+  },
+  "perceive information": {
+   "pos": "phrase",
+   "co": [
+    "perceive information visually",
+    "perceive something as …",
+    "how clients perceive you"
+   ],
+   "fam": [
+    [
+     "perception",
+     "noun",
+     "восприятие"
+    ],
+    [
+     "perceptive",
+     "adjective",
+     "проницательный"
+    ]
+   ],
+   "nu": "perceive is formal. In everyday speech: understand, take in.",
+   "syn": [
+    [
+     "take in",
+     "informal: understand and remember",
+     "усвоить"
+    ],
+    [
+     "understand",
+     "neutral",
+     "понимать"
+    ],
+    [
+     "see as",
+     "perceive as, simpler",
+     "воспринимать как"
+    ]
+   ],
+   "tip": "Some clients perceive information better with pictures."
+  },
+  "tips": {
+   "pos": "noun, plural",
+   "co": [
+    "useful tips",
+    "give tips on",
+    "top tips for healthy eating"
+   ],
+   "fam": [
+    [
+     "tip",
+     "verb",
+     "давать чаевые"
+    ]
+   ],
+   "nu": "tips = short practical advice. Also money for a waiter.",
+   "syn": [
+    [
+     "advice",
+     "uncountable: some advice, not an advice",
+     "совет"
+    ],
+    [
+     "hints",
+     "small clues",
+     "подсказки"
+    ],
+    [
+     "recommendations",
+     "more formal",
+     "рекомендации"
+    ]
+   ],
+   "tip": "Here are three tips for less sugar."
+  },
+  "without complaining": {
+   "pos": "phrase",
+   "co": [
+    "without complaining",
+    "make a complaint",
+    "complain about"
+   ],
+   "fam": [
+    [
+     "complaint",
+     "noun",
+     "жалоба"
+    ],
+    [
+     "complain",
+     "verb",
+     "жаловаться"
+    ]
+   ],
+   "nu": "After without, use -ing: without complaining, without eating.",
+   "syn": [
+    [
+     "moan",
+     "informal, British",
+     "ныть"
+    ],
+    [
+     "grumble",
+     "complain quietly",
+     "ворчать"
+    ]
+   ],
+   "tip": "She changed her diet without complaining once."
+  },
+  "vocation vacation": {
+   "pos": "noun",
+   "co": [
+    "find your vocation",
+    "a sense of vocation",
+    "go on vacation"
+   ],
+   "fam": [
+    [
+     "vocational",
+     "adjective",
+     "профессиональный (о обучении)"
+    ]
+   ],
+   "nu": "vocation = the work you feel you were born for. vacation = holiday (American).",
+   "syn": [
+    [
+     "calling",
+     "very close to vocation",
+     "призвание"
+    ],
+    [
+     "holiday",
+     "British for vacation",
+     "отпуск"
+    ],
+    [
+     "career",
+     "your work over many years",
+     "карьера"
+    ]
+   ],
+   "tip": "Nutrition is my vocation, not just a job."
+  },
+  "attention to detail attentive to detail": {
+   "pos": "noun",
+   "co": [
+    "great attention to detail",
+    "pay attention to",
+    "attentive to clients"
+   ],
+   "fam": [
+    [
+     "attention",
+     "noun",
+     "внимание"
+    ],
+    [
+     "attentive",
+     "adjective",
+     "внимательный"
+    ],
+    [
+     "attend",
+     "verb",
+     "посещать; уделять внимание"
+    ]
+   ],
+   "nu": "attention TO detail (noun), attentive TO detail (adjective).",
+   "syn": [
+    [
+     "careful",
+     "doesn't make mistakes",
+     "аккуратный"
+    ],
+    [
+     "thorough",
+     "checks everything completely",
+     "тщательный"
+    ],
+    [
+     "meticulous",
+     "very careful, formal",
+     "скрупулёзный"
+    ]
+   ],
+   "tip": "I'm attentive to detail: I check every label."
+  },
+  "dependable reliable": {
+   "pos": "adjective",
+   "co": [
+    "a reliable coach",
+    "totally dependable",
+    "reliable information"
+   ],
+   "fam": [
+    [
+     "rely on",
+     "verb",
+     "полагаться на"
+    ],
+    [
+     "reliability",
+     "noun",
+     "надёжность"
+    ]
+   ],
+   "nu": "Both mean you can trust someone. reliable is more common.",
+   "syn": [
+    [
+     "trustworthy",
+     "honest, you can trust them",
+     "заслуживающий доверия"
+    ],
+    [
+     "consistent",
+     "always the same quality",
+     "последовательный"
+    ]
+   ],
+   "tip": "Clients can rely on me. I'm reliable."
+  },
+  "over eating": {
+   "pos": "noun",
+   "co": [
+    "avoid over-eating",
+    "over-eat at night",
+    "stress over-eating"
+   ],
+   "fam": [
+    [
+     "over-eat",
+     "verb",
+     "переедать"
+    ]
+   ],
+   "nu": "over- = too much: overeat, overwork, overthink.",
+   "syn": [
+    [
+     "binge eating",
+     "eating a lot quickly, out of control; a medical term",
+     "компульсивное переедание"
+    ],
+    [
+     "snacking",
+     "eating small things often",
+     "перекусы"
+    ]
+   ],
+   "tip": "Stress can lead to over-eating."
+  },
+  "i didn't have time to cook": {
+   "pos": "phrase",
+   "co": [
+    "have time to cook",
+    "no time to cook",
+    "find time to"
+   ],
+   "fam": [],
+   "nu": "have time TO + verb. Not: have time for cook.",
+   "syn": [
+    [
+     "I was too busy to cook",
+     "stronger",
+     "была слишком занята, чтобы готовить"
+    ],
+    [
+     "I didn't get round to cooking",
+     "informal",
+     "руки не дошли"
+    ]
+   ],
+   "tip": "I didn't have time to cook, so I ordered food."
+  },
+  "restrictions limitations": {
+   "pos": "noun, plural",
+   "co": [
+    "dietary restrictions",
+    "strict restrictions",
+    "know your limitations"
+   ],
+   "fam": [
+    [
+     "restrict",
+     "verb",
+     "ограничивать"
+    ],
+    [
+     "limit",
+     "noun / verb",
+     "предел; ограничивать"
+    ]
+   ],
+   "nu": "restrictions = rules that stop you. limitations = what you can't do.",
+   "syn": [
+    [
+     "rules",
+     "what you must do",
+     "правила"
+    ],
+    [
+     "limits",
+     "the maximum",
+     "пределы"
+    ],
+    [
+     "boundaries",
+     "personal limits",
+     "границы"
+    ]
+   ],
+   "tip": "Do you have any dietary restrictions?"
+  },
+  "i'm done with diets": {
+   "pos": "phrase",
+   "co": [
+    "I'm done with it",
+    "be done with something",
+    "I'm so done"
+   ],
+   "fam": [],
+   "nu": "be done with = you finished and don't want it any more. Informal.",
+   "syn": [
+    [
+     "I'm sick of",
+     "annoyed after too much",
+     "надоело"
+    ],
+    [
+     "I've had enough of",
+     "stronger",
+     "с меня хватит"
+    ],
+    [
+     "give up",
+     "stop trying",
+     "бросить"
+    ]
+   ],
+   "tip": "I'm done with diets. I want a normal way to eat."
+  },
+  "healthier happier": {
+   "pos": "adjective",
+   "co": [
+    "a healthier lifestyle",
+    "healthier and happier",
+    "feel happier"
+   ],
+   "fam": [
+    [
+     "health",
+     "noun",
+     "здоровье"
+    ],
+    [
+     "happiness",
+     "noun",
+     "счастье"
+    ]
+   ],
+   "nu": "Short adjectives with -y: y → ier (healthy → healthier, happy → happier).",
+   "syn": [
+    [
+     "fitter",
+     "in better physical shape",
+     "в лучшей форме"
+    ],
+    [
+     "better",
+     "general",
+     "лучше"
+    ]
+   ],
+   "tip": "Not more healthy, but healthier."
+  },
+  "it pushed me it motivated me to": {
+   "pos": "phrase",
+   "co": [
+    "push me to change",
+    "motivate someone to",
+    "my motivation"
+   ],
+   "fam": [
+    [
+     "motivation",
+     "noun",
+     "мотивация"
+    ],
+    [
+     "motivated",
+     "adjective",
+     "мотивированный"
+    ]
+   ],
+   "nu": "push someone TO do, motivate someone TO do.",
+   "syn": [
+    [
+     "inspire",
+     "give positive ideas and energy",
+     "вдохновить"
+    ],
+    [
+     "encourage",
+     "support someone to do it",
+     "поощрять"
+    ],
+    [
+     "force",
+     "make someone do it, negative",
+     "заставить"
+    ]
+   ],
+   "tip": "My health check pushed me to change my diet."
+  },
+  "transferable skills": {
+   "pos": "noun phrase (plural)",
+   "co": [
+    "develop transferable skills",
+    "highlight your transferable skills",
+    "transferable skills such as communication",
+    "key / valuable transferable skills"
+   ],
+   "fam": [
+    [
+     "transfer",
+     "verb",
+     "переносить, переводить"
+    ],
+    [
+     "transfer",
+     "noun",
+     "перевод, перенос"
+    ]
+   ],
+   "nu": "Transferable skills are skills you can take from one job to another: communication, problem-solving, time management. Very important when you change career.",
+   "syn": [
+    [
+     "soft skills",
+     "people and communication skills: Teamwork is a soft skill.",
+     "мягкие навыки"
+    ],
+    [
+     "hard skills",
+     "technical skills for one job: Python, SQL.",
+     "технические навыки"
+    ],
+    [
+     "core skills",
+     "the main, basic skills for a job.",
+     "ключевые навыки"
+    ]
+   ],
+   "tip": "Changing career? Show in your CV how old skills transfer: teaching → explaining tech to clients."
+  },
+  "think outside the box": {
+   "pos": "idiom (think – thought – thought)",
+   "co": [
+    "think outside the box to solve a problem",
+    "encourage people to think outside the box",
+    "we need to think outside the box",
+    "a chance to think outside the box"
+   ],
+   "fam": [],
+   "nu": "An informal idiom: find a creative, unusual solution, not the standard one. It is very common in interviews and job ads, so some people find it a cliché.",
+   "syn": [
+    [
+     "be creative",
+     "simpler and neutral: She is very creative.",
+     "быть креативным"
+    ],
+    [
+     "think creatively",
+     "the same idea without an idiom, a bit more formal.",
+     "мыслить творчески"
+    ],
+    [
+     "come up with a new approach",
+     "more concrete: We came up with a new approach to testing.",
+     "найти новый подход"
+    ],
+    [
+     "≠ stick to the usual way",
+     "the opposite: do it like always.",
+     "действовать по шаблону"
+    ]
+   ],
+   "tip": "Careful: in IT ‘out of the box’ usually means ‘ready to use without setup’: The tool works out of the box."
+  },
+  "set goals": {
+   "pos": "verb + noun (set – set – set)",
+   "co": [
+    "set clear goals",
+    "set realistic goals",
+    "set goals for the sprint",
+    "achieve / reach a goal",
+    "SMART goals"
+   ],
+   "fam": [
+    [
+     "goal-setting",
+     "noun",
+     "постановка целей"
+    ]
+   ],
+   "nu": "Set goals = decide what you want to achieve. When you finish, you achieve or reach a goal (not ‘make a goal’).",
+   "syn": [
+    [
+     "set targets",
+     "usually numbers: sales targets.",
+     "устанавливать плановые показатели"
+    ],
+    [
+     "set objectives",
+     "more formal, often in business plans.",
+     "ставить цели, задачи"
+    ],
+    [
+     "plan",
+     "more general: decide what to do and when.",
+     "планировать"
+    ]
+   ],
+   "tip": "Many IT teams use OKRs (Objectives and Key Results) to set goals."
+  },
+  "critical thinking": {
+   "pos": "noun phrase (uncountable)",
+   "co": [
+    "critical thinking skills",
+    "use critical thinking",
+    "develop critical thinking",
+    "strong critical thinking"
+   ],
+   "fam": [
+    [
+     "critical",
+     "adjective",
+     "критический"
+    ],
+    [
+     "criticise",
+     "verb",
+     "критиковать"
+    ],
+    [
+     "critically",
+     "adverb",
+     "критически"
+    ]
+   ],
+   "nu": "It is not about criticising people. You ask questions, check facts and don’t accept information without proof.",
+   "syn": [
+    [
+     "analytical thinking",
+     "break a problem into parts.",
+     "аналитическое мышление"
+    ],
+    [
+     "problem-solving",
+     "finding solutions.",
+     "решение проблем"
+    ],
+    [
+     "≠ blind trust",
+     "accept everything without checking.",
+     "слепое доверие"
+    ]
+   ],
+   "tip": "With AI tools, always check the code or facts — that is critical thinking."
+  },
+  "determination": {
+   "pos": "noun (uncountable)",
+   "co": [
+    "show determination",
+    "great determination",
+    "with determination",
+    "determination to succeed",
+    "hard work and determination"
+   ],
+   "fam": [
+    [
+     "determined",
+     "adjective",
+     "решительный, полный решимости"
+    ],
+    [
+     "determine",
+     "verb",
+     "определять"
+    ]
+   ],
+   "nu": "A strong wish to reach a goal and not give up. Pattern: determination to + verb.",
+   "syn": [
+    [
+     "persistence",
+     "you keep going for a long time.",
+     "настойчивость"
+    ],
+    [
+     "motivation",
+     "the reason why you want to do it.",
+     "мотивация"
+    ],
+    [
+     "resilience",
+     "you recover quickly after problems.",
+     "стойкость"
+    ]
+   ],
+   "tip": "The verb determine usually means ‘find out / decide’ (визначати). For the person, use the adjective: I’m determined to pass."
+  },
+  "team player": {
+   "pos": "noun",
+   "co": [
+    "a real team player",
+    "be a team player",
+    "a good team player",
+    "a team-player attitude"
+   ],
+   "fam": [
+    [
+     "teamwork",
+     "noun",
+     "командная работа"
+    ],
+    [
+     "teammate",
+     "noun",
+     "коллега по команде"
+    ]
+   ],
+   "nu": "A team player helps others, shares information and puts team goals first. It is very common in job ads and CVs, so prove it with an example.",
+   "syn": [
+    [
+     "team worker",
+     "the same idea, less common.",
+     "командный игрок"
+    ],
+    [
+     "collaborative",
+     "adjective: likes working with others.",
+     "склонный к сотрудничеству"
+    ],
+    [
+     "≠ lone wolf",
+     "a person who prefers to work alone.",
+     "одиночка"
+    ]
+   ],
+   "tip": "In an interview, don’t just say ‘I’m a team player’ – tell a short story about helping a teammate meet a deadline."
+  },
+  "integrity": {
+   "pos": "noun (uncountable)",
+   "co": [
+    "personal integrity",
+    "act with integrity",
+    "a person of integrity",
+    "professional integrity",
+    "data integrity (IT)"
+   ],
+   "fam": [],
+   "nu": "Integrity = you are honest and do the right thing even when nobody checks. Uncountable.",
+   "syn": [
+    [
+     "honesty",
+     "telling the truth; integrity is wider.",
+     "честность"
+    ],
+    [
+     "reliability",
+     "people can trust you to do what you promise.",
+     "надёжность"
+    ],
+    [
+     "ethics",
+     "rules about what is right and wrong.",
+     "этика"
+    ]
+   ],
+   "tip": "In IT, data integrity has a different meaning: the data is correct and not damaged."
+  },
+  "resourceful": {
+   "pos": "adjective",
+   "co": [
+    "a resourceful problem solver",
+    "very resourceful",
+    "resourceful and creative",
+    "resourceful under pressure"
+   ],
+   "fam": [
+    [
+     "resource",
+     "noun",
+     "ресурс"
+    ],
+    [
+     "resourcefulness",
+     "noun",
+     "находчивость"
+    ]
+   ],
+   "nu": "You find a way to solve a problem even with little time, money or tools.",
+   "syn": [
+    [
+     "creative",
+     "new and original ideas, not always practical",
+     "креативный"
+    ],
+    [
+     "inventive",
+     "good at creating new things",
+     "находчивый"
+    ],
+    [
+     "proactive",
+     "acts early without being told",
+     "проактивный"
+    ]
+   ],
+   "tip": "Not “full of resources” — it’s about using what you have in a smart way."
+  },
+  "communication skills": {
+   "pos": "noun phrase (plural)",
+   "co": [
+    "strong communication skills",
+    "excellent communication skills",
+    "written and verbal communication skills",
+    "improve your communication skills"
+   ],
+   "fam": [
+    [
+     "communicate",
+     "verb",
+     "общаться"
+    ],
+    [
+     "communication",
+     "noun",
+     "общение, коммуникация"
+    ],
+    [
+     "communicator",
+     "noun",
+     "коммуникатор, человек, который умеет общаться"
+    ]
+   ],
+   "nu": "Always plural skills in this phrase. A typical soft skill in job ads.",
+   "syn": [
+    [
+     "interpersonal skills",
+     "how well you work with people.",
+     "навыки межличностного общения"
+    ],
+    [
+     "people skills",
+     "informal, same idea.",
+     "умение работать с людьми"
+    ],
+    [
+     "presentation skills",
+     "speaking to a group.",
+     "навыки презентации"
+    ]
+   ],
+   "tip": "For ‘коммуникабельный’ in a CV, write ‘strong communication skills’ or ‘a good communicator’, not ‘communicative’."
+  },
+  "problem solving": {
+   "pos": "noun, uncountable",
+   "co": [
+    "fast problem solving",
+    "problem solving skills",
+    "customer problem solving",
+    "improve problem solving"
+   ],
+   "fam": [
+    [
+     "problem",
+     "noun",
+     "проблема"
+    ],
+    [
+     "solve",
+     "verb",
+     "решать"
+    ],
+    [
+     "solution",
+     "noun",
+     "решение"
+    ]
+   ],
+   "nu": "Here: how well and how fast a company fixes a customer’s problem, e.g. in a service review.",
+   "syn": [
+    [
+     "customer support",
+     "the team or service that helps customers",
+     "служба поддержки"
+    ],
+    [
+     "troubleshooting",
+     "finding the cause of a technical problem step by step",
+     "устранение неполадок"
+    ],
+    [
+     "issue resolution",
+     "formal: fixing a problem or complaint",
+     "решение проблемы"
+    ]
+   ],
+   "tip": "As a noun it is often written without a hyphen; before another noun use a hyphen: problem-solving skills."
+  },
+  "adaptable adaptability": {
+   "pos": "adjective – noun",
+   "co": [
+    "be adaptable to change",
+    "a highly adaptable person",
+    "show adaptability",
+    "adaptability is a key skill"
+   ],
+   "fam": [
+    [
+     "adapt",
+     "verb",
+     "приспосабливаться; адаптировать"
+    ],
+    [
+     "adaptation",
+     "noun",
+     "адаптация"
+    ]
+   ],
+   "nu": "Use adaptable about a person: I’m adaptable. Use adaptability for the skill: Adaptability is important. The noun is uncountable.",
+   "syn": [
+    [
+     "flexible – flexibility",
+     "very close; also about time: flexible working hours.",
+     "гибкий – гибкость"
+    ],
+    [
+     "open-minded",
+     "ready to accept new ideas, not only to change what you do.",
+     "открытый к новому"
+    ],
+    [
+     "≠ rigid",
+     "cannot or will not change.",
+     "негибкий"
+    ]
+   ],
+   "tip": "Many -able adjectives make nouns with -ability: reliable → reliability, available → availability."
+  },
+  "flexible flexibility": {
+   "pos": "adjective – noun",
+   "co": [
+    "be flexible about something",
+    "flexible hours",
+    "show flexibility",
+    "flexibility at work",
+    "need more flexibility"
+   ],
+   "fam": [
+    [
+     "flexibly",
+     "adverb",
+     "гибко"
+    ],
+    [
+     "inflexible",
+     "adjective",
+     "негибкий"
+    ]
+   ],
+   "nu": "Adjective → noun: -ible → -ibility. The stress moves: FLEX-i-ble → flex-i-BIL-i-ty.",
+   "syn": [
+    [
+     "adaptable – adaptability",
+     "a similar pair, about adapting to new situations.",
+     "адаптивный – адаптивность"
+    ],
+    [
+     "agile – agility",
+     "fast change, common in IT.",
+     "гибкий – гибкость"
+    ],
+    [
+     "≠ rigid – rigidity",
+     "the opposite pair.",
+     "жёсткий – жёсткость"
+    ]
+   ],
+   "tip": "The same pattern: possible → possibility, responsible → responsibility."
+  },
+  "motivated motivation": {
+   "pos": "adjective – noun",
+   "co": [
+    "a motivated engineer",
+    "lack of motivation",
+    "high motivation",
+    "motivation to learn",
+    "lose motivation"
+   ],
+   "fam": [
+    [
+     "motivate",
+     "verb",
+     "мотивировать"
+    ],
+    [
+     "motivating",
+     "adjective",
+     "мотивирующий"
+    ],
+    [
+     "demotivated",
+     "adjective",
+     "демотивированный"
+    ]
+   ],
+   "nu": "Motivated is the adjective (a motivated person); motivation is the noun, usually uncountable (I have a lot of motivation).",
+   "syn": [
+    [
+     "drive",
+     "noun: strong inner energy: She has a lot of drive.",
+     "внутренний драйв"
+    ],
+    [
+     "enthusiasm",
+     "excitement about something.",
+     "энтузиазм"
+    ],
+    [
+     "incentive",
+     "something from outside that motivates, often money: a bonus incentive.",
+     "стимул"
+    ]
+   ],
+   "tip": "No ‘a’ before motivation in general: I have motivation / I lost my motivation."
+  },
+  "confident confidence": {
+   "pos": "adjective – noun",
+   "co": [
+    "be confident in meetings",
+    "speak with confidence",
+    "gain confidence",
+    "grow in confidence"
+   ],
+   "fam": [
+    [
+     "confidently",
+     "adverb",
+     "уверенно"
+    ],
+    [
+     "self-confident",
+     "adjective",
+     "уверенный в себе"
+    ]
+   ],
+   "nu": "-ent adjective → -ence noun: confident → confidence, like different → difference.",
+   "syn": [
+    [
+     "sure – certainty",
+     "about facts, not about yourself.",
+     "определённый – уверенность"
+    ],
+    [
+     "self-assured",
+     "a more formal adjective.",
+     "уверенный в себе"
+    ],
+    [
+     "≠ insecure – insecurity",
+     "not confident.",
+     "неуверенный – неуверенность"
+    ]
+   ],
+   "tip": "‘With confidence’ is very common: speak / present with confidence."
+  },
+  "dependable dependability": {
+   "pos": "adjective – noun",
+   "co": [
+    "very dependable",
+    "show dependability",
+    "dependability and punctuality",
+    "a dependable team lead"
+   ],
+   "fam": [
+    [
+     "depend",
+     "verb",
+     "полагаться"
+    ],
+    [
+     "dependably",
+     "adverb",
+     "надёжно"
+    ]
+   ],
+   "nu": "-able adjective → -ability noun: dependable → dependability, reliable → reliability.",
+   "syn": [
+    [
+     "reliable – reliability",
+     "a more common pair.",
+     "надёжный – надёжность"
+    ],
+    [
+     "trustworthy – trustworthiness",
+     "about honesty.",
+     "заслуживающий доверия – надёжность, честность"
+    ],
+    [
+     "≠ unreliable",
+     "you can’t count on them.",
+     "ненадёжный"
+    ]
+   ],
+   "tip": "In references and reviews, dependable is high praise."
+  },
+  "resourceful resourcefulness": {
+   "pos": "adjective – noun",
+   "co": [
+    "resourceful",
+    "show resourcefulness",
+    "a resourceful solution",
+    "resourcefulness and initiative"
+   ],
+   "fam": [
+    [
+     "resource",
+     "noun",
+     "ресурс"
+    ],
+    [
+     "resourcefully",
+     "adverb",
+     "находчиво"
+    ]
+   ],
+   "nu": "Resourceful (adj.) = good at finding ways to solve problems; resourcefulness (noun) = this quality. Suffix -ness makes a noun.",
+   "syn": [
+    [
+     "ingenuity",
+     "formal noun: clever new ideas",
+     "смекалка, находчивость"
+    ],
+    [
+     "creativity",
+     "making new ideas in general",
+     "креативность"
+    ],
+    [
+     "initiative",
+     "starting things yourself",
+     "инициатива"
+    ]
+   ],
+   "tip": "More -ful → -fulness pairs: helpful → helpfulness, thoughtful → thoughtfulness."
+  },
+  "independent independence": {
+   "pos": "adjective – noun",
+   "co": [
+    "independence at work",
+    "value independence",
+    "gain independence",
+    "show independence"
+   ],
+   "fam": [
+    [
+     "independently",
+     "adverb",
+     "самостоятельно"
+    ],
+    [
+     "dependent",
+     "adjective",
+     "зависимый"
+    ],
+    [
+     "depend on",
+     "verb",
+     "зависеть от"
+    ]
+   ],
+   "nu": "-ent → -ence: independent → independence. Independence is uncountable.",
+   "syn": [
+    [
+     "autonomy",
+     "formal: freedom to make decisions at work.",
+     "автономия"
+    ],
+    [
+     "freedom",
+     "more general.",
+     "свобода"
+    ],
+    [
+     "≠ dependence",
+     "you need someone or something.",
+     "зависимость"
+    ]
+   ],
+   "tip": "Spelling: independence, not ‘independance’."
+  },
+  "ambitious ambition": {
+   "pos": "adjective – noun",
+   "co": [
+    "an ambitious person / plan",
+    "my ambition is to + verb",
+    "achieve an ambition",
+    "career ambitions"
+   ],
+   "fam": [
+    [
+     "ambitiously",
+     "adverb",
+     "амбициозно"
+    ],
+    [
+     "unambitious",
+     "adjective",
+     "неамбициозный"
+    ]
+   ],
+   "nu": "Ambitious describes the person; ambition is the wish itself. Pattern: My ambition is to become a tech lead.",
+   "syn": [
+    [
+     "driven – drive",
+     "very close, motivated to succeed: She has a lot of drive.",
+     "целеустремлённый – настойчивость"
+    ],
+    [
+     "goal",
+     "a neutral word for a target.",
+     "цель"
+    ],
+    [
+     "≠ arrogant",
+     "negative: thinking you are better than others.",
+     "высокомерный"
+    ]
+   ],
+   "tip": "Spelling: ambitious ends in -tious, not -cious."
+  },
+  "passionate passion": {
+   "pos": "adjective – noun",
+   "co": [
+    "passionate about something",
+    "a passionate developer",
+    "a passion for something",
+    "show passion",
+    "be passionate about learning"
+   ],
+   "fam": [
+    [
+     "passionately",
+     "adverb",
+     "страстно, с увлечением"
+    ],
+    [
+     "dispassionate",
+     "adjective",
+     "беспристрастный, непредвзятый"
+    ]
+   ],
+   "nu": "Passionate (adj.) = you love what you do and put energy into it. Passion (noun) = that strong feeling. Positive but very common in CVs.",
+   "syn": [
+    [
+     "enthusiastic",
+     "similar, a bit less strong: enthusiastic about the project.",
+     "увлечённый, с энтузиазмом"
+    ],
+    [
+     "keen on",
+     "informal, British: I’m keen on data science.",
+     "увлекаться"
+    ],
+    [
+     "motivated",
+     "you have reasons and energy to work, less emotional",
+     "мотивированный"
+    ]
+   ],
+   "tip": "Prepositions: passionate ABOUT, a passion FOR. “Passionate” is an over-used CV word — add a fact to prove it."
+  },
+  "enthusiastic enthusiasm": {
+   "pos": "adjective – noun",
+   "co": [
+    "be enthusiastic about something",
+    "show enthusiasm",
+    "with enthusiasm",
+    "enthusiasm for the job",
+    "an enthusiastic junior"
+   ],
+   "fam": [
+    [
+     "enthusiastically",
+     "adverb",
+     "с увлечением"
+    ],
+    [
+     "enthusiast",
+     "noun",
+     "энтузиаст"
+    ]
+   ],
+   "nu": "Adjective → noun: -astic → -asm. Use the adjective after be (He is enthusiastic) and the noun after show or with (He shows enthusiasm).",
+   "syn": [
+    [
+     "excited – excitement",
+     "a similar pair, more about one moment: excitement about the launch.",
+     "взволнованный – волнение"
+    ],
+    [
+     "passionate – passion",
+     "stronger, a deep love for a field.",
+     "страстный – страсть"
+    ],
+    [
+     "motivated – motivation",
+     "about the reason to work hard.",
+     "мотивированный – мотивация"
+    ]
+   ],
+   "tip": "Typical mistake: He has a lot of enthusiastic. The noun is enthusiasm."
+  },
+  "honest honesty": {
+   "pos": "adjective – noun",
+   "co": [
+    "honesty and integrity",
+    "value honesty",
+    "be honest about your skills",
+    "brutally honest",
+    "with complete honesty"
+   ],
+   "fam": [
+    [
+     "honestly",
+     "adverb",
+     "честно"
+    ],
+    [
+     "dishonest",
+     "adjective",
+     "нечестный"
+    ],
+    [
+     "dishonesty",
+     "noun",
+     "нечестность"
+    ]
+   ],
+   "nu": "Honesty is uncountable: Honesty is important (not ‘an honesty’). In a profile, being honest means you don’t make your skills bigger than they are.",
+   "syn": [
+    [
+     "integrity",
+     "wider: honest and doing the right thing, even when no one checks.",
+     "порядочность, честность"
+    ],
+    [
+     "transparency",
+     "being open with information, often about companies: transparency in pricing.",
+     "прозрачность"
+    ],
+    [
+     "≠ dishonesty",
+     "lying or hiding the truth.",
+     "нечестность"
+    ]
+   ],
+   "tip": "Both words start with a silent h: an honest person, honesty."
+  },
+  "authentic authenticity": {
+   "pos": "adjective – noun",
+   "co": [
+    "be authentic",
+    "value authenticity",
+    "show authenticity",
+    "authenticity in interviews"
+   ],
+   "fam": [
+    [
+     "authentically",
+     "adverb",
+     "аутентично, искренне"
+    ],
+    [
+     "authentication",
+     "noun",
+     "аутентификация"
+    ]
+   ],
+   "nu": "Authenticity is uncountable. In interviews it means you speak as yourself, not with memorised ‘perfect’ answers.",
+   "syn": [
+    [
+     "sincerity",
+     "very close, about honest feelings.",
+     "искренность"
+    ],
+    [
+     "honesty",
+     "you tell the truth.",
+     "честность"
+    ],
+    [
+     "≠ pretending",
+     "acting like someone you are not.",
+     "притворство"
+    ]
+   ],
+   "tip": "Word stress moves: auTHENtic, but authenTIcity."
+  },
+  "old news": {
+   "pos": "noun phrase (informal)",
+   "co": [
+    "That’s old news.",
+    "be old news",
+    "become old news",
+    "already old news",
+    "old news by next year"
+   ],
+   "fam": [],
+   "nu": "Informal: something everybody already knows, or not new or interesting any more. Uncountable: no ‘an’.",
+   "syn": [
+    [
+     "outdated",
+     "not modern or correct any more.",
+     "устаревший"
+    ],
+    [
+     "yesterday’s news",
+     "the same meaning, informal.",
+     "вчерашний день"
+    ],
+    [
+     "common knowledge",
+     "something everyone knows.",
+     "общеизвестный факт"
+    ]
+   ],
+   "tip": "‘News’ is uncountable and takes a singular verb: The news is good."
+  },
+  "ai literacy": {
+   "pos": "noun (uncountable)",
+   "co": [
+    "improve your AI literacy",
+    "basic AI literacy",
+    "AI literacy training",
+    "AI literacy skills"
+   ],
+   "fam": [
+    [
+     "literate",
+     "adjective",
+     "грамотный"
+    ],
+    [
+     "illiterate",
+     "adjective",
+     "неграмотный"
+    ]
+   ],
+   "nu": "Literacy first meant reading and writing. Now it also means basic knowledge in an area: AI literacy, digital literacy.",
+   "syn": [
+    [
+     "digital literacy",
+     "basic skills with computers and online tools in general.",
+     "цифровая грамотность"
+    ],
+    [
+     "AI skills",
+     "more practical: prompting, using tools in your daily work.",
+     "навыки работы с ИИ"
+    ],
+    [
+     "prompt engineering",
+     "one narrow, technical part: writing good prompts.",
+     "промпт-инжиниринг"
+    ]
+   ],
+   "tip": "Don’t confuse literacy (грамотность) with literature (литература)."
+  },
+  "previous experience": {
+   "pos": "noun phrase",
+   "co": [
+    "previous experience in…",
+    "no previous experience required",
+    "relevant previous experience",
+    "previous experience with React"
+   ],
+   "fam": [
+    [
+     "previously",
+     "adverb",
+     "раньше"
+    ],
+    [
+     "experienced",
+     "adjective",
+     "опытный"
+    ],
+    [
+     "inexperienced",
+     "adjective",
+     "неопытный"
+    ]
+   ],
+   "nu": "The jobs and projects you did before. Experience about work is uncountable: no “an experience” or “experiences” here.",
+   "syn": [
+    [
+     "work experience",
+     "the same idea, very common in CVs",
+     "опыт работы"
+    ],
+    [
+     "background",
+     "your experience and education in general",
+     "бэкграунд"
+    ],
+    [
+     "track record",
+     "proof of past results: a strong track record in sales.",
+     "послужной список, подтверждённые результаты"
+    ]
+   ],
+   "tip": "Preposition: experience IN a field (in marketing), WITH a tool (with Python)."
+  },
+  "conflict resolution": {
+   "pos": "noun phrase",
+   "co": [
+    "conflict resolution skills",
+    "conflict resolution training",
+    "effective conflict resolution",
+    "a conflict resolution process"
+   ],
+   "fam": [
+    [
+     "resolve",
+     "verb",
+     "решать, урегулировать"
+    ],
+    [
+     "resolution",
+     "noun",
+     "решение, урегулирование"
+    ],
+    [
+     "conflicting",
+     "adjective",
+     "противоречивый"
+    ]
+   ],
+   "nu": "A soft skill: you help people talk, understand each other and find a solution. Common in job ads for leads and managers.",
+   "syn": [
+    [
+     "problem-solving",
+     "solving any problem, not only between people.",
+     "решение проблем"
+    ],
+    [
+     "mediation",
+     "a neutral person helps two sides agree.",
+     "медиация, посредничество"
+    ],
+    [
+     "negotiation",
+     "talking to reach a deal.",
+     "переговоры"
+    ]
+   ],
+   "tip": "Resolution has other meanings too: a New Year’s resolution (обещание себе), screen resolution (разрешение экрана)."
+  },
+  "tough job market": {
+   "pos": "noun phrase",
+   "co": [
+    "in a tough job market",
+    "a tough job market for juniors",
+    "The job market is tough right now.",
+    "stand out in a tough job market",
+    "a competitive job market"
+   ],
+   "fam": [],
+   "nu": "A tough job market = many candidates, few vacancies, so finding a job takes longer. Tough is informal here but very common.",
+   "syn": [
+    [
+     "a competitive job market",
+     "more neutral: many people want the same jobs.",
+     "конкурентный рынок труда"
+    ],
+    [
+     "a challenging job market",
+     "more formal and polite.",
+     "сложный рынок труда"
+    ],
+    [
+     "≠ a candidate-driven market",
+     "the opposite: many jobs, companies compete for people.",
+     "рынок кандидата"
+    ]
+   ],
+   "tip": "We say ‘in a tough job market’ (in, not on)."
+  },
+  "ai boom": {
+   "pos": "noun phrase",
+   "co": [
+    "the AI boom",
+    "during the AI boom",
+    "benefit from the AI boom",
+    "fuel the AI boom",
+    "a tech boom"
+   ],
+   "fam": [
+    [
+     "boom",
+     "verb",
+     "бурно расти"
+    ],
+    [
+     "booming",
+     "adjective",
+     "быстрорастущий"
+    ]
+   ],
+   "nu": "A boom is a period of very fast growth, usually with a lot of money and new jobs. We say the AI boom.",
+   "syn": [
+    [
+     "growth",
+     "general word, can be slow: steady growth.",
+     "рост"
+    ],
+    [
+     "hype",
+     "a lot of excitement, maybe more than the real value.",
+     "ажиотаж, хайп"
+    ],
+    [
+     "≠ crash / bust",
+     "a sudden fall after a boom: the dot-com crash.",
+     "крах, обвал"
+    ]
+   ],
+   "tip": "The adjective is common in news: The AI market is booming."
+  },
+  "audit your experience": {
+   "pos": "verb phrase",
+   "co": [
+    "audit your experience",
+    "review your experience",
+    "list your achievements",
+    "reflect on your experience"
+   ],
+   "fam": [
+    [
+     "audit",
+     "noun",
+     "аудит, проверка"
+    ],
+    [
+     "auditor",
+     "noun",
+     "аудитор"
+    ]
+   ],
+   "nu": "Audit usually means an official check of money or processes. Here it is figurative: look carefully at all your past work to find useful skills.",
+   "syn": [
+    [
+     "review your experience",
+     "neutral, simpler.",
+     "пересмотреть свой опыт"
+    ],
+    [
+     "reflect on",
+     "think deeply about what you did and learned.",
+     "поразмышлять над"
+    ],
+    [
+     "take stock of",
+     "informal: check what you have now.",
+     "подвести итоги"
+    ]
+   ],
+   "tip": "Experience (uncountable) = опыт; an experience (countable) = случай, впечатление."
+  },
+  "with fresh eyes": {
+   "pos": "idiom",
+   "co": [
+    "look at something with fresh eyes",
+    "see it with fresh eyes",
+    "come back to it with fresh eyes",
+    "a fresh pair of eyes"
+   ],
+   "fam": [],
+   "nu": "After a break you notice mistakes you missed before. ‘A fresh pair of eyes’ = another person who checks your work.",
+   "syn": [
+    [
+     "a second pair of eyes",
+     "another person reviews it: Can you be a second pair of eyes on this PR?",
+     "ещё один взгляд (другого человека)"
+    ],
+    [
+     "take a step back",
+     "stop and look at the bigger picture.",
+     "посмотреть со стороны"
+    ],
+    [
+     "sleep on it",
+     "wait until tomorrow before you decide.",
+     "отложить решение до утра"
+    ]
+   ],
+   "tip": "In code review: ‘Could you take a look with fresh eyes?’"
+  },
+  "ai proof skills": {
+   "pos": "noun phrase",
+   "co": [
+    "develop AI-proof skills",
+    "AI-proof jobs",
+    "an AI-proof career",
+    "truly AI-proof"
+   ],
+   "fam": [],
+   "nu": "-proof = protected from: waterproof, future-proof. AI-proof skills are mostly human ones: judgment, empathy, communication. Informal, common in articles.",
+   "syn": [
+    [
+     "future-proof",
+     "will stay useful for a long time.",
+     "перспективный, устойчивый к изменениям"
+    ],
+    [
+     "soft skills / human skills",
+     "communication, teamwork and similar skills.",
+     "мягкие навыки"
+    ],
+    [
+     "transferable skills",
+     "skills you can use in many different jobs.",
+     "переносимые навыки"
+    ]
+   ],
+   "tip": "Use a hyphen before a noun: AI-proof skills. Other -proof words: bulletproof, future-proof."
+  },
+  "bridge the gap": {
+   "pos": "verb phrase (idiom)",
+   "co": [
+    "bridge the gap between X and Y",
+    "bridge the skills gap",
+    "help bridge the gap",
+    "a gap in knowledge"
+   ],
+   "fam": [],
+   "nu": "Figurative: close a difference between two things. Use between: bridge the gap between QA and automation.",
+   "syn": [
+    [
+     "close the gap",
+     "very close.",
+     "сократить разрыв"
+    ],
+    [
+     "fill the gap",
+     "add the missing part.",
+     "восполнить пробел"
+    ],
+    [
+     "connect",
+     "simpler, more general.",
+     "соединить"
+    ]
+   ],
+   "tip": "Gap = розрив, прогалина: a gap in your CV = a period without work."
+  },
+  "industry specific terms": {
+   "pos": "noun phrase",
+   "co": [
+    "use industry-specific terms",
+    "technical terms",
+    "explain terms clearly",
+    "industry jargon"
+   ],
+   "fam": [
+    [
+     "specific",
+     "adjective",
+     "конкретный"
+    ],
+    [
+     "specifically",
+     "adverb",
+     "именно, конкретно"
+    ],
+    [
+     "specify",
+     "verb",
+     "уточнять"
+    ]
+   ],
+   "nu": "Words that people in one field use. They help your CV in that field, but explain them to non-specialists.",
+   "syn": [
+    [
+     "jargon",
+     "often negative: special words other people don’t understand.",
+     "жаргон"
+    ],
+    [
+     "terminology",
+     "formal: all the terms of a field.",
+     "терминология"
+    ],
+    [
+     "buzzwords",
+     "popular words to sound modern, often empty.",
+     "модные словечки"
+    ]
+   ],
+   "tip": "Specific is not «специфический» (strange). Specific = particular, exact."
+  },
+  "connect the dots": {
+   "pos": "verb phrase (idiom)",
+   "co": [
+    "connect the dots between A and B",
+    "help the listener connect the dots",
+    "connect the dots for the interviewer"
+   ],
+   "fam": [],
+   "nu": "Show how separate facts or experiences are related, so people see the whole picture. Common in interviews and presentations.",
+   "syn": [
+    [
+     "link",
+     "simpler: link your experience to the job.",
+     "связать"
+    ],
+    [
+     "make the connection",
+     "see how two things are related.",
+     "увидеть связь"
+    ],
+    [
+     "put two and two together",
+     "informal: understand from the facts.",
+     "сложить два и два, догадаться"
+    ]
+   ],
+   "tip": "In a cover letter: past experience → skill → value for this job."
+  },
+  "side hustle": {
+   "pos": "noun (informal)",
+   "co": [
+    "start a side hustle",
+    "have a side hustle",
+    "turn a side hustle into a business",
+    "earn money from a side hustle"
+   ],
+   "fam": [
+    [
+     "hustle",
+     "noun / verb",
+     "активная работа ради заработка; активно зарабатывать"
+    ]
+   ],
+   "nu": "A side hustle is extra work, usually for money, outside your main job. It is informal; in a CV ‘side project’ or ‘freelance work’ sounds more professional.",
+   "syn": [
+    [
+     "side project",
+     "you build it to learn or for fun, not always for money.",
+     "сайд-проект"
+    ],
+    [
+     "second job",
+     "regular work for another employer.",
+     "вторая работа"
+    ],
+    [
+     "freelance work",
+     "work for different clients, without a long contract.",
+     "фриланс"
+    ]
+   ],
+   "tip": "Check your contract: some companies want you to tell them about a side hustle."
+  },
+  "think in verbs not titles": {
+   "pos": "phrase",
+   "co": [
+    "Think in verbs, not titles.",
+    "start each CV line with an action verb",
+    "focus on what you did, not your job title",
+    "use strong verbs: built, led, reduced, launched"
+   ],
+   "fam": [],
+   "nu": "CV and interview advice: a job title says little, an action verb shows what you really did and what changed.",
+   "syn": [
+    [
+     "show, don't tell",
+     "general advice: give facts and examples, not labels: don't say ‘I'm a leader’, show how you led a team.",
+     "покажи, а не рассказывай"
+    ],
+    [
+     "action verbs",
+     "the words this advice is about: built, led, launched, reduced.",
+     "глаголы действия"
+    ],
+    [
+     "≠ list your job titles",
+     "the opposite: only position names, no actions: ‘Senior Developer, Team Lead’.",
+     "перечислять должности"
+    ]
+   ],
+   "tip": "Use the Past Simple for past jobs (built, led) and add a number if you can: ‘reduced load time by 40%’."
+  },
+  "comfort with new tools": {
+   "pos": "noun phrase",
+   "co": [
+    "comfort with new tools",
+    "comfort with technology",
+    "be comfortable with new tools",
+    "comfortable with Jira and Figma"
+   ],
+   "fam": [
+    [
+     "comfortable",
+     "adjective",
+     "удобный; тот, кто чувствует себя уверенно"
+    ],
+    [
+     "comfortably",
+     "adverb",
+     "удобно, легко"
+    ],
+    [
+     "uncomfortable",
+     "adjective",
+     "неудобный"
+    ]
+   ],
+   "nu": "Job-ad language: you are not afraid of new software and learn it quickly. In CVs it is often ‘comfortable with + tool’.",
+   "syn": [
+    [
+     "tech-savvy",
+     "informal: good with technology.",
+     "технически подкованный"
+    ],
+    [
+     "adaptability",
+     "general ability to adapt to change.",
+     "адаптивность"
+    ],
+    [
+     "willingness to learn",
+     "you want to learn, maybe not fast yet.",
+     "готовность учиться"
+    ]
+   ],
+   "tip": "CV line: ‘Comfortable with Jira, Figma and Notion.’"
+  },
+  "skill gap": {
+   "pos": "noun",
+   "co": [
+    "close / fill / bridge a skill gap",
+    "identify skill gaps",
+    "a skill gap in cloud",
+    "a skills gap analysis"
+   ],
+   "fam": [],
+   "nu": "A skill gap is what you still need to learn for a job. In an interview it is fine to name one if you say how you are closing it.",
+   "syn": [
+    [
+     "weakness",
+     "more general and personal: What is your biggest weakness?",
+     "слабое место"
+    ],
+    [
+     "lack of experience",
+     "about time in a role, not only skills.",
+     "недостаток опыта"
+    ],
+    [
+     "knowledge gap",
+     "about information you don’t know, not practical skills.",
+     "пробел в знаниях"
+    ]
+   ],
+   "tip": "Both ‘skill gap’ and ‘skills gap’ are correct; ‘skills gap’ is common about a whole industry or country."
+  },
+  "every experience counts": {
+   "pos": "phrase",
+   "co": [
+    "every experience counts",
+    "every detail counts",
+    "every little bit counts",
+    "first impressions count"
+   ],
+   "fam": [],
+   "nu": "Count here means ‘be important’. The phrase encourages you: even small experience (volunteering, a pet project) can go in your CV.",
+   "syn": [
+    [
+     "every experience matters",
+     "same meaning, a bit more neutral.",
+     "любой опыт важен"
+    ],
+    [
+     "nothing is wasted",
+     "informal: everything you did can help.",
+     "ничто не напрасно"
+    ],
+    [
+     "it all adds up",
+     "informal: small things together become something big.",
+     "всё это накапливается"
+    ]
+   ],
+   "tip": "Count = matter is very common: First impressions count. Every vote counts."
+  },
+  "go back to square one": {
+   "pos": "idiom",
+   "co": [
+    "go back to square one",
+    "be back to square one",
+    "start from scratch",
+    "start over"
+   ],
+   "fam": [],
+   "nu": "Informal idiom: your work did not succeed and you must start again from the very beginning. Usually sounds negative.",
+   "syn": [
+    [
+     "start from scratch",
+     "start with nothing; neutral, common in IT: build it from scratch.",
+     "начать с нуля"
+    ],
+    [
+     "start over",
+     "American, informal: start again.",
+     "начать заново"
+    ],
+    [
+     "back to the drawing board",
+     "the plan failed, we need a new one.",
+     "возвращаемся к планированию"
+    ]
+   ],
+   "tip": "From scratch is often positive in IT: I built this app from scratch."
+  },
+  "industry recognised credentials": {
+   "pos": "noun phrase",
+   "co": [
+    "earn industry-recognised credentials",
+    "hold credentials",
+    "professional credentials",
+    "credentials such as AWS or PMP",
+    "list your credentials on LinkedIn"
+   ],
+   "fam": [
+    [
+     "recognise",
+     "verb",
+     "признавать"
+    ],
+    [
+     "recognition",
+     "noun",
+     "признание"
+    ],
+    [
+     "credential",
+     "noun",
+     "документ о квалификации"
+    ]
+   ],
+   "nu": "Credentials = certificates or qualifications that prove your skills. Usually plural.",
+   "syn": [
+    [
+     "certificate",
+     "one document after a course or an exam.",
+     "сертификат"
+    ],
+    [
+     "certification",
+     "the status of being certified: AWS certification.",
+     "сертификация"
+    ],
+    [
+     "qualification",
+     "a general word: degrees, certificates.",
+     "квалификация"
+    ]
+   ],
+   "tip": "Recognised (UK) = recognized (US); choose one spelling in your CV. In IT, credentials can also mean a login and password."
+  },
+  "low cost to no cost": {
+   "pos": "phrase (adjective)",
+   "co": [
+    "low-cost to no-cost courses",
+    "low cost to no cost options",
+    "a low-cost solution",
+    "at no cost",
+    "free of charge"
+   ],
+   "fam": [
+    [
+     "cost",
+     "noun / verb (cost – cost – cost)",
+     "стоимость; стоить"
+    ],
+    [
+     "costly",
+     "adjective",
+     "дорогой, затратный"
+    ]
+   ],
+   "nu": "It means ‘cheap or even free’. Typical in articles and ads about courses, tools and services. Before a noun use hyphens: low-cost to no-cost tools.",
+   "syn": [
+    [
+     "affordable",
+     "not expensive, people can pay for it: affordable courses.",
+     "доступный (по цене)"
+    ],
+    [
+     "free of charge",
+     "a formal way to say free.",
+     "бесплатно"
+    ],
+    [
+     "budget",
+     "a cheap, simple version: a budget airline.",
+     "бюджетный"
+    ]
+   ],
+   "tip": "‘Free’ can mean ‘свободный’ or ‘бесплатный’; ‘no cost’ is always about money."
+  },
+  "signal initiative": {
+   "pos": "verb + noun",
+   "co": [
+    "signal initiative to a recruiter",
+    "show initiative",
+    "take the initiative",
+    "on your own initiative"
+   ],
+   "fam": [
+    [
+     "initiate",
+     "verb",
+     "инициировать, начинать"
+    ],
+    [
+     "signal",
+     "noun",
+     "сигнал"
+    ]
+   ],
+   "nu": "Signal = show something without saying it directly. Initiative = you start things yourself and don’t wait to be told.",
+   "syn": [
+    [
+     "show initiative",
+     "the most common and simple way to say it.",
+     "проявлять инициативу"
+    ],
+    [
+     "take the initiative",
+     "be the first to act: She took the initiative and fixed it.",
+     "взять инициативу на себя"
+    ],
+    [
+     "demonstrate",
+     "a more formal ‘show’, with proof.",
+     "демонстрировать"
+    ]
+   ],
+   "tip": "Here ‘initiative’ is uncountable: ‘show initiative’. ‘An initiative’ is a project or plan: a new company initiative."
+  },
+  "day in the life": {
+   "pos": "noun phrase",
+   "co": [
+    "a day in the life of a QA engineer",
+    "‘a day in the life’ videos",
+    "a typical day",
+    "show a day in the life"
+   ],
+   "fam": [],
+   "nu": "A popular video or article format: it shows what a person really does during a normal working day.",
+   "syn": [
+    [
+     "a typical day",
+     "neutral: What’s a typical day like?",
+     "типичный день"
+    ],
+    [
+     "behind the scenes",
+     "what people don’t usually see.",
+     "за кулисами"
+    ],
+    [
+     "job shadowing",
+     "you follow someone at work to learn.",
+     "наблюдение за работой специалиста"
+    ]
+   ],
+   "tip": "Good interview question: ‘What does a typical day look like in this role?’"
+  },
+  "through line": {
+   "pos": "noun (countable)",
+   "co": [
+    "the through line of my career",
+    "a clear through line",
+    "find the through line",
+    "The through line is …"
+   ],
+   "fam": [],
+   "nu": "A through line connects all your jobs and projects into one story. It is useful in a CV summary and in ‘Tell me about yourself’. Also written through-line.",
+   "syn": [
+    [
+     "common thread",
+     "very close and more common: the common thread in all my jobs.",
+     "общая нить"
+    ],
+    [
+     "theme",
+     "more general: the main theme of the talk.",
+     "тема"
+    ],
+    [
+     "narrative",
+     "the whole story you tell: a clear career narrative.",
+     "рассказ, нарратив"
+    ]
+   ],
+   "tip": "Say it in one sentence – ‘The through line of my career is …’ – and then give 2–3 examples."
+  },
+  "reframe longevity as loyalty": {
+   "pos": "phrase (career advice)",
+   "co": [
+    "reframe something as something",
+    "reframe a weakness as a strength",
+    "show loyalty",
+    "long tenure"
+   ],
+   "fam": [
+    [
+     "frame",
+     "verb / noun",
+     "формулировать, подавать; рамка"
+    ],
+    [
+     "loyal",
+     "adjective",
+     "преданный, лояльный"
+    ]
+   ],
+   "nu": "Present many years in one company as a strength (loyalty, deep knowledge), not as “you never changed jobs”.",
+   "syn": [
+    [
+     "present as",
+     "more neutral: present your experience as a strength",
+     "подавать как"
+    ],
+    [
+     "spin",
+     "informal, can sound manipulative",
+     "подать в выгодном свете"
+    ],
+    [
+     "tenure",
+     "the time you work in one place",
+     "стаж работы в компании"
+    ]
+   ],
+   "tip": "Pattern: reframe X AS Y. In an interview: “Six years taught me how the whole product grows.”"
+  },
+  "industry disruptions": {
+   "pos": "noun phrase",
+   "co": [
+    "an industry disruption",
+    "go through a disruption",
+    "a major disruption",
+    "disrupt the market",
+    "a disruptive technology"
+   ],
+   "fam": [
+    [
+     "disrupt",
+     "verb",
+     "нарушать, ломать привычный порядок"
+    ],
+    [
+     "disruptive",
+     "adjective",
+     "разрушительный; прорывной"
+    ],
+    [
+     "disruptor",
+     "noun",
+     "тот, кто меняет рынок"
+    ]
+   ],
+   "nu": "In business a disruption is a big change, often a new technology, that changes how a whole industry works.",
+   "syn": [
+    [
+     "change",
+     "a general, smaller word.",
+     "изменение"
+    ],
+    [
+     "shift",
+     "a move in a new direction: a shift to remote work.",
+     "сдвиг, переход"
+    ],
+    [
+     "transformation",
+     "a big planned change.",
+     "трансформация"
+    ]
+   ],
+   "tip": "Disruption can also mean a short problem: a service disruption = перебои в работе сервиса."
+  },
+  "lead by example": {
+   "pos": "phrase (lead – led – led)",
+   "co": [
+    "lead by example",
+    "a manager who leads by example",
+    "try to lead by example",
+    "leading by example",
+    "set an example"
+   ],
+   "fam": [
+    [
+     "leader",
+     "noun",
+     "лидер, руководитель"
+    ],
+    [
+     "leadership",
+     "noun",
+     "лидерство"
+    ],
+    [
+     "example",
+     "noun",
+     "пример"
+    ]
+   ],
+   "nu": "You don’t only tell people what to do — you do it well yourself first. Positive, often said about good managers and tech leads.",
+   "syn": [
+    [
+     "set an example",
+     "show others how to behave by your actions: She sets an example for juniors.",
+     "подавать пример"
+    ],
+    [
+     "role model",
+     "a person others want to copy: He’s a role model for the team.",
+     "образец"
+    ],
+    [
+     "walk the talk",
+     "informal: do what you say: Leaders must walk the talk.",
+     "подкреплять слова делом"
+    ]
+   ],
+   "tip": "Past form is ‘led’, not ‘leaded’: She led by example."
+  },
+  "own it and articulate it": {
+   "pos": "phrase (advice)",
+   "co": [
+    "own your story",
+    "own your mistakes",
+    "articulate your value",
+    "articulate it clearly",
+    "own it and articulate it"
+   ],
+   "fam": [
+    [
+     "ownership",
+     "noun",
+     "ответственность, причастность"
+    ],
+    [
+     "articulate",
+     "adjective",
+     "красноречивый, чётко выражающийся"
+    ],
+    [
+     "articulation",
+     "noun",
+     "чёткая формулировка"
+    ]
+   ],
+   "nu": "Own it = accept something as yours, without hiding or apologising. Articulate it = explain it clearly. Career advice for interviews and CVs.",
+   "syn": [
+    [
+     "take ownership of",
+     "accept responsibility for a task or result: take ownership of the release.",
+     "взять ответственность за"
+    ],
+    [
+     "explain clearly",
+     "plain words for articulate",
+     "чётко объяснить"
+    ],
+    [
+     "present it confidently",
+     "show it in a positive way, no apologies",
+     "уверенно подать"
+    ]
+   ],
+   "tip": "Here articulate is a verb /ɑːˈtɪkjʊleɪt/. As an adjective (/-lət/) it means “good at speaking clearly”: an articulate speaker."
+  },
+  "flexibility": {
+   "pos": "noun (uncountable)",
+   "co": [
+    "flexibility at work",
+    "flexibility in working hours",
+    "show flexibility",
+    "more flexibility",
+    "the flexibility to work from home"
+   ],
+   "fam": [
+    [
+     "flexible",
+     "adjective",
+     "гибкий"
+    ],
+    [
+     "flexibly",
+     "adverb",
+     "гибко"
+    ],
+    [
+     "inflexible",
+     "adjective",
+     "негибкий"
+    ]
+   ],
+   "nu": "Being able to change easily. At work it often means flexible hours or remote work. Stress: flex-i-BIL-i-ty.",
+   "syn": [
+    [
+     "adaptability",
+     "about people: changing to fit new situations.",
+     "адаптивность"
+    ],
+    [
+     "agility",
+     "fast and easy change, popular in IT (Agile).",
+     "гибкость, скорость реакции"
+    ],
+    [
+     "≠ rigidity",
+     "no change is possible.",
+     "жёсткость"
+    ]
+   ],
+   "tip": "In job ads, flexibility often means flexible hours or remote work."
   }
  }
 }
