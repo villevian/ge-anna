@@ -1,0 +1,123 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Anna · Lesson feedback · 26 December 2026</title><style>
+*{box-sizing:border-box}body{margin:0;background:#f6f7fb;color:#1d2433;font:16px/1.55 Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+.wrap{max-width:880px;margin:0 auto;padding:28px 18px 60px}
+header{background:linear-gradient(135deg,#eef4ff,#fdf3ff);border:1px solid #e3e8f4;border-radius:22px;padding:26px 24px}
+.kick{font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:#5b6b8c;font-weight:600}
+h1{font-size:28px;line-height:1.2;margin:6px 0 8px}h2{font-size:20px;margin:0 0 12px}h3{font-size:16px;margin:18px 0 6px}
+.lead{font-size:17px;color:#344055;margin:0}
+.card{background:#fff;border:1px solid #e6e9f1;border-radius:18px;padding:22px;margin-top:16px;box-shadow:0 1px 2px rgba(20,30,60,.04)}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}@media(max-width:700px){.grid{grid-template-columns:1fr}h1{font-size:24px}}
+.tag{display:inline-block;font-size:12px;font-weight:600;padding:3px 9px;border-radius:99px;background:#eef2fb;color:#3b4d78}
+.muted{color:#6a7590;font-size:14px}
+/* level scale */
+.scale{position:relative;margin:34px 6px 8px;height:14px;border-radius:99px;background:linear-gradient(90deg,#ffe3d6,#fff1c7 35%,#dff3e4 70%,#d9ecff)}
+.scale .fill{position:absolute;left:0;top:0;bottom:0;border-radius:99px;background:linear-gradient(90deg,#ff9a6b,#f5c04a,#4cbf7a);opacity:.9;transition:width 1.2s cubic-bezier(.2,.8,.2,1)}
+.ticks{display:flex;justify-content:space-between;margin:8px 0 0;font-size:12px;color:#6a7590;font-weight:600}
+.pin{position:absolute;top:-30px;transform:translateX(-50%);font-size:12px;font-weight:700;white-space:nowrap;transition:left 1.2s cubic-bezier(.2,.8,.2,1)}
+.pin.now{color:#1d2433}.pin.now:after{content:"";display:block;width:3px;height:22px;background:#1d2433;margin:2px auto 0;border-radius:2px}
+.pin.goal{color:#7a3fd1}.pin.goal:after{content:"";display:block;width:0;height:22px;border-left:3px dashed #7a3fd1;margin:2px auto 0}
+.dot{position:absolute;top:50%;width:10px;height:10px;margin:-5px 0 0 -5px;border-radius:50%;background:#fff;border:2px solid #9aa4bb}
+.path{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center;font-size:13px;color:#4a5570;margin:4px 0 14px}.path b{color:#1d2433}.path i{font-style:normal;color:#9aa4bb}
+.sk{display:grid;grid-template-columns:150px 1fr 48px;align-items:center;gap:10px;margin:9px 0;font-size:14px}
+.bar{height:9px;border-radius:99px;background:#eef1f7;overflow:hidden}.bar i{display:block;height:100%;border-radius:99px;transition:width 1.2s}
+/* speed */
+.big{font-size:44px;font-weight:800;line-height:1}.big small{font-size:15px;font-weight:600;color:#6a7590;margin-left:4px}
+.zone{position:relative;height:12px;border-radius:99px;margin:16px 0 6px;background:linear-gradient(90deg,#ffe3d6 0 33.3%,#fff1c7 33.3% 55.5%,#dff3e4 55.5% 77.7%,#d9ecff 77.7%)}.zone b.raw{background:none;border-left:3px dashed #1d2433;width:0}
+.zone b{position:absolute;top:-6px;width:4px;height:24px;background:#1d2433;border-radius:2px;transform:translateX(-50%);transition:left 1.2s}
+.zl{position:relative;height:16px;font-size:11px;color:#6a7590}.zl span{position:absolute;transform:translateX(-50%);white-space:nowrap}.leg{font-size:12px;color:#6a7590;margin-top:6px}
+.focus{border:2px solid #ffd7a8;background:#fffaf3}.focus .fi{display:flex;flex-direction:column;gap:2px;padding:10px 0;border-top:1px solid #f6e6d0}.focus .fi:first-of-type{border-top:0}.focus .fi span{font-size:14px;color:#4a5570}
+.hist{display:flex;align-items:flex-end;gap:8px;height:70px;margin-top:14px;border-bottom:1px solid #e6e9f1}
+.hist div{flex:0 0 34px;background:#c9d7f5;border-radius:6px 6px 0 0;position:relative}.hist div.cur{background:#4a78e0}
+.hist div span{position:absolute;bottom:-20px;left:50%;transform:translateX(-50%);font-size:10px;color:#6a7590;white-space:nowrap}
+.hist div em{position:absolute;top:-17px;left:50%;transform:translateX(-50%);font-size:11px;font-style:normal;font-weight:700}
+.stat{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:28px}.stat div{min-width:0;background:#f7f9fd;border-radius:12px;padding:10px 12px}
+.stat b{display:block;font-size:20px}.stat span{font-size:12px;color:#6a7590}
+ul{padding-left:20px;margin:6px 0}li{margin:4px 0}
+.ok li::marker{content:"✓  ";color:#2f9d5b;font-weight:700}
+table{width:100%;border-collapse:separate;border-spacing:0;font-size:14px;margin-top:6px}
+th{text-align:left;font-size:12px;text-transform:uppercase;letter-spacing:.05em;color:#6a7590;padding:8px 10px;border-bottom:1px solid #e6e9f1}
+td{padding:10px;border-bottom:1px solid #f0f2f7;vertical-align:top}
+td.bad{color:#b3261e;background:#fff5f4}td.good{color:#1e7a45;background:#f2fbf5}td.p{font-weight:600;width:24%}
+.tbl{overflow-x:auto}
+details{border:1px solid #e6e9f1;border-radius:14px;padding:4px 16px;margin:10px 0;background:#fff}
+summary{cursor:pointer;font-weight:700;padding:10px 0;list-style:none;display:flex;justify-content:space-between}summary::-webkit-details-marker{display:none}
+summary:after{content:"+";color:#4a78e0;font-size:20px;line-height:1}details[open] summary:after{content:"–"}
+.ua{color:#6a7590;font-size:13px}
+.tip{background:#f4f0ff;border-radius:12px;padding:12px 14px;margin-top:12px;font-size:15px}
+pre.pr{white-space:pre-wrap;background:#f7f9fd;border:1px solid #e6e9f1;border-radius:12px;padding:14px;font:14px/1.55 inherit;font-family:inherit;margin:10px 0}.cp{border:0;background:#4a78e0;color:#fff;font-weight:700;border-radius:10px;padding:11px 16px;min-height:44px;cursor:pointer}.cp+a{margin-left:12px;color:#4a78e0;font-weight:600}
+nav.top{display:flex;justify-content:space-between;margin:0 0 12px}nav.top a{color:#4a78e0;font-weight:700;text-decoration:none;padding:10px 4px;min-height:44px}
+footer{text-align:center;color:#8a93a8;font-size:13px;margin-top:34px}
+</style></head><body><div class="wrap">
+<nav class="top"><a href="../index.html" style="display:inline-flex;align-items:center;gap:6px;background:#fff;border:1.5px solid #d0d5e2;border-radius:12px;padding:9px 16px;min-height:44px;font-weight:700;text-decoration:none;box-shadow:0 1px 3px rgba(20,30,60,.08)">🏠 My dashboard</a><a href="index.html">📅 All feedback</a></nav>
+<header><div class="kick">Lesson feedback · 26 December 2026</div><h1>A place to live: moving, phrasal verbs and <i>could do with</i></h1><p class="lead">We talked about moving house: why people move, why young people find it easier, and what kind of home you would choose. You described your flat in the Netherlands and explained in English why you want to live in a lively area, close to shops, clinics and public and commercial places. The star of the lesson was <i>could do with</i>: by the end you used it easily – <i>I could do with some peace and quiet. You could do with being more confident.</i> You spoke a lot today, with long answers and your own opinions.</p></header>
+<div class="card focus"><h2>🎯 Our focus now</h2><p class="muted" style="margin:-4px 0 10px">What we practise in every lesson and every homework until it becomes automatic.</p>
+<div class="fi"><b>1. could do with + noun or -ing</b><span><i>I could do with <u>a cup of coffee</u> · some peace and quiet · a bit <u>of</u> time for myself</i>. With a verb: <i>I could do with <u>living</u> closer to the centre. You could do with <u>updating</u> your CV.</i></span></div>
+<div class="fi"><b>2. Phrasal verbs for home</b><span><i>move <u>out</u> · move <u>in</u> with · move <u>away</u> · knock <u>down</u> a wall · put <u>in</u> central heating · put <u>up</u> the rent</i>. The small word changes the meaning.</span></div>
+<div class="fi"><b>3. Still our focus: the small words</b><span><i>be · to · of</i>: <i>close <u>to</u> the shops · a bit <u>of</u> time · people who <u>are</u> clean and organised</i>.</span></div>
+</div>
+
+<div class="card"><h2>Where you are now</h2>
+<div class="scale"><div class="fill" data-w="44" style="width:0"></div><span class="dot" style="left:38%" title="07.12 · B1"></span><span class="dot" style="left:43%" title="15.12 · B1"></span>
+<div class="pin now" style="left:44%">You · B1</div><div class="pin goal" style="left:50%">Goal · B1+</div></div>
+<div class="ticks"><span>A2</span><span>A2+</span><span>B1</span><span>B1+</span><span>B2</span><span>B2+</span><span>C1</span></div>
+<h3>By skill</h3><div class="sk"><span>Speaking with people</span><div class="bar"><i data-w="48" style="width:0;background:#4cbf7a"></i></div><b>B1+</b></div><div class="sk"><span>Vocabulary</span><div class="bar"><i data-w="45" style="width:0;background:#4cbf7a"></i></div><b>B1+</b></div><div class="sk"><span>Grammar accuracy</span><div class="bar"><i data-w="40" style="width:0;background:#4cbf7a"></i></div><b>B1</b></div><div class="sk"><span>Fluency</span><div class="bar"><i data-w="44" style="width:0;background:#4cbf7a"></i></div><b>B1</b></div><div class="sk"><span>Pronunciation</span><div class="bar"><i data-w="36" style="width:0;background:#f5c04a"></i></div><b>B1</b></div>
+<p class="muted">AI estimate from the lesson recording (CEFR descriptors). The grey dots are your previous lessons. Your speaking was strong today: long answers with reasons, opinions and examples from your life. The internet was unstable and we turned the cameras off, but you kept going.</p>
+<div class="tip">You asked about words in context and then used them straight away: <i>lively → I prefer a tiny apartment in a lively neighbourhood</i>, <i>keep clean and tidy → I can keep all my stuff clean and tidy</i>. That’s how new words become yours.</div></div>
+
+<div class="grid"><div class="card"><h2>Better since last time</h2><ul class="ok"><li><b>be · to · of are coming back:</b> <i>I want to be closer <b>to</b> public and commercial places · a bit <b>of</b> time for myself</i>.</li><li><b>Longer answers with reasons:</b> why older people stay in their homes and why young people move more easily.</li><li><b>-ing after a preposition:</b> after one hint you said <i>I could do with renewing</i> and <i>you could do with being more confident</i> on your own.</li><li><b>You fix yourself:</b> <i>much big → much bigger</i>, <i>I was living → I have been living alone</i>.</li></ul></div>
+<div class="card"><h2>What you do well</h2><ul class="ok"><li><b>Opinions with arguments:</b> <i>It’s very hard to sell a house and buy another one or move your stuff to another place.</i></li><li><b>Guessing from context:</b> <i>lively</i> – «оживлённый», <i>keep clean and tidy</i> – «в чистоте и порядке», <i>share the cost</i>.</li><li><b>Matching with logic:</b> you checked each half by meaning (the tiny kitchen → we knocked down a wall to make it bigger).</li><li><b>Real talk about your life:</b> your flat with a storage room, what you need from a flatmate, living independently – <i>independent, strong woman</i>!</li></ul></div></div>
+
+<div class="card" style="border:2px solid #bfe5cc;background:#f6fcf8"><h2>✅ Grammar you got right</h2><p class="muted">Your own sentences from the recording. These structures are already yours – keep using them.</p>
+<div class="tbl"><table><tr><th>Structure</th><th>You said</th></tr>
+<tr><td class="p">Comparing generations</td><td class="good">For an older generation, I think it’s <b>not so popular</b>, but for a young generation, it’s <b>more popular</b>.</td></tr>
+<tr><td class="p">Giving reasons</td><td class="good">I don’t think it’s often <b>because it’s very hard to sell</b> a house and buy another one.</td></tr>
+<tr><td class="p">could do with + noun</td><td class="good">I <b>could do with</b> a cup of coffee. · I <b>could do with</b> some peace and quiet. · I <b>could do with</b> a bit of time for myself.</td></tr>
+<tr><td class="p">could do with + -ing</td><td class="good">You <b>could do with being</b> more confident. · I <b>could do with renewing</b> my CV.</td></tr>
+<tr><td class="p">hate + -ing</td><td class="good">I <b>hate being</b> untidy.</td></tr>
+<tr><td class="p">prefer · closer to</td><td class="good">I <b>prefer</b> a tiny apartment in a lively neighbourhood. · I want to be <b>closer to</b> public and commercial places.</td></tr>
+<tr><td class="p">New words in your own sentences</td><td class="good">I can <b>keep</b> all my stuff <b>clean and tidy</b>. · I don’t like a <b>chaotic</b> environment. · Just a normal day, I <b>treated myself</b> a little bit.</td></tr>
+<tr><td class="p">Self-correction</td><td class="good"><i>much big → <b>much bigger</b></i> · <i>I’m not in very good condition → <b>it’s</b> not in very good condition</i> · <i>I was living alone → <b>I have been living</b> alone</i></td></tr>
+</table></div>
+<div class="tip">A lot of B1+ language came out in free speaking today, not only in the exercise. The table below is the short list of what is left to polish.</div></div>
+
+<div class="card"><h2>What we did</h2><ol>
+<li><b>Warm-up:</b> how you spent Christmas and New Year plans – <i>treat myself</i>.</li>
+<li><b>Moving house (1B):</b> how often people move, older and younger generations, why many Ukrainians moved to safer places.</li>
+<li><b>Words in bold (Exercise 2):</b> <i>freezing, could do with, tiny, rough, surrounded by, moved out, move away, put up the rent, not in very good condition</i>, then matching the sentence halves.</li>
+<li><b>Phrasal verbs and collocations:</b> <i>move out / in / away, knock down, put in, keep fit, keep clean and tidy, share the cost, a shared bathroom</i>.</li>
+<li><b>could do with:</b> a coffee, some peace and quiet, time for myself, living closer, updating your CV, being more confident (<i>assertive</i>).</li>
+<li><b>Your home:</b> a tiny flat in a lively neighbourhood or a big house in the countryside? Storage space, rules when you share a flat.</li>
+<li><b>Bonus words:</b> <i>come across as, ghosting, orbiting, selfish, get married</i>.</li></ol></div>
+
+<div class="card"><h2>What to work on</h2><p class="muted">Patterns from today, not single slips. Most of your sentences were correct – these are the few things left to polish.</p>
+<div class="tbl"><table><tr><th>Pattern</th><th>You said</th><th>Better</th><th>Why</th></tr>
+<tr><td class="p">1. Phrases with nouns</td><td class="bad">I had a little bit misunderstanding · one sleeping room</td><td class="good">I had <b>a little misunderstanding</b> / <b>a bit of a</b> misunderstanding · one <b>bedroom</b></td><td><i>a little</i> + noun or <i>a bit of</i> + noun. A room for sleeping is a <i>bedroom</i>.<br><small>🇺🇦 <i>a little</i> + іменник або <i>a bit of</i> + іменник. Спальня — <i>bedroom</i>.</small></td></tr>
+<tr><td class="p">2. State verbs → present simple</td><td class="bad">We are not matching.</td><td class="good">We <b>don’t match</b>. / We’re not a good match.</td><td><i>match</i> here is a state, not an action now, so present simple.<br><small>🇺🇦 <i>match</i> тут — стан, а не дія зараз, тому present simple.</small></td></tr>
+<tr><td class="p">3. how, not what</td><td class="bad">you do not good react on this</td><td class="good">you <b>don’t react well to</b> it</td><td>How? → <i>well</i> (not <i>good</i>). We react <b>to</b> something.<br><small>🇺🇦 Як? → <i>well</i>, а не <i>good</i>. Реагувати на щось — <i>react to</i>.</small></td></tr>
+<tr><td class="p">4. people + verb</td><td class="bad">some amount of people stays in old houses</td><td class="good"><b>some people stay</b> in their old homes</td><td><i>people</i> is plural: <i>they stay</i>, no -s. <i>Amount of</i> is for uncountable things (an amount of money).<br><small>🇺🇦 <i>people</i> — множина: <i>they stay</i>, без -s. <i>Amount of</i> — для незлічуваного (an amount of money).</small></td></tr>
+<tr><td class="p">5. After a preposition → -ing</td><td class="bad">I could do with live closer · you could do with renew your CV</td><td class="good">I could do with <b>living</b> closer · you could do with <b>updating</b> your CV</td><td><i>with</i> is a preposition, and after a preposition the verb takes <b>-ing</b>.<br><small>🇺🇦 <i>with</i> — прийменник, а після прийменника дієслово з <b>-ing</b>.</small></td></tr>
+<tr><td class="p">6. Life until now → present perfect</td><td class="bad">bigger part of my life, I was living alone</td><td class="good">for most of my life, I <b>have lived / have been living</b> alone</td><td>It started in the past and is still true now, so present perfect.<br><small>🇺🇦 Почалося в минулому і триває досі, тому present perfect.</small></td></tr>
+<tr><td class="p">7. Word order and fixed phrases</td><td class="bad">don’t wake up me · you have to married · you had to born kids · in Netherlands</td><td class="good">don’t <b>wake me up</b> · you have to <b>get married</b> · you have to <b>have</b> kids · in <b>the</b> Netherlands</td><td>A pronoun goes between <i>wake</i> and <i>up</i>. <i>get married, have kids</i> are fixed phrases. <i>the Netherlands</i> always has <i>the</i>.<br><small>🇺🇦 Займенник стоїть між <i>wake</i> і <i>up</i>. <i>get married, have kids</i> — сталі фрази. <i>the Netherlands</i> — завжди з <i>the</i>.</small></td></tr>
+</table></div>
+<div class="tip">After <i>could do with</i>, ask yourself: <b>is the next word a verb?</b> → add <b>-ing</b>: <i>living, updating, being</i>. <b>Is it a thing?</b> → just the noun: <i>a coffee, some help</i>.</div></div>
+
+<div class="card"><h2>Rules card</h2><p class="muted">Open a rule when you do homework.</p>
+<details><summary><b>📘 Відкрий, подивись правило · 1. could do with</b></summary><p><b>could do with</b> = I would like / I need, in a soft, friendly way («мне бы не помешало»). Don’t translate it word by word: learn it as one block.<br>+ noun: <i>I could do with a break · some help · a cup of coffee · some peace and quiet · a bit of time for myself</i>.<br>+ verb: <i>with</i> is a preposition, so <b>-ing</b>: <i>I could do with living closer to the centre. You could do with updating your CV. You could do with being more confident.</i><br>Advice to a friend or a client: <i>You could do with…</i></p></details>
+<details><summary><b>📘 Відкрий, подивись правило · 2. Preposition + -ing</b></summary><p>After <i>with, without, of, about, before, after</i> the verb takes <b>-ing</b>: <i>without drinking, I’m afraid of walking in the dark, I hate being untidy, I could do with living closer</i>.</p></details>
+<details><summary><b>📘 Відкрий, подивись правило · 3. Extreme adjectives</b></summary><p>Some adjectives already mean “very”: <i>cold → <b>freezing</b>, small → <b>tiny</b>, tired → <b>exhausted</b>, big → <b>huge</b>, wet → <b>soaked</b></i>. We don’t say <i>very freezing</i> or <i>tinier</i>. They are stronger and more emotional: <i>It’s freezing in here!</i></p></details>
+<details><summary><b>📘 Відкрий, подивись правило · 4. move out / in / away · knock down · put in · put up</b></summary><p><b>move out (of)</b> — leave your home: <i>Our kids have moved out.</i> · <b>move in (with)</b> — start living in a place or with someone: <i>I’m going to move in with a friend.</i> · <b>move away</b> — go to live far away: <i>I didn’t want to move away from the area.</i><br><b>knock down</b> — destroy a wall or a building: <i>We knocked down one wall.</i> Also: <i>knock the price down</i>. · <b>put in</b> — install: <i>We put in central heating / a new boiler / a shower.</i> · <b>put up</b> — make higher: <i>My landlord wants to put up the rent.</i></p></details>
+<details><summary><b>📘 Відкрий, подивись правило · 5. rough, fit, share</b></summary><p><b>rough</b> /rʌf/ (like <i>cough</i>): a <b>rough neighbourhood</b> — not safe · a <b>rough day</b> — a hard day · a <b>rough draft</b> — not finished.<br><b>fit</b> — in good physical shape: <i>be fit, keep fit, stay fit, get fit</i>. <i>We’re not as fit as we were.</i><br><b>share</b>: <i>share the cost, share a flat with a friend, a shared bathroom</i> (on Booking: you use it with other guests).</p></details>
+<details><summary><b>📘 Відкрий, подивись правило · 6. lively and quiet</b></summary><p>A <b>lively</b> neighbourhood — a lot of people, shops and cafés · a <b>quiet</b> neighbourhood. The centre of a city is often called <b>downtown</b>. Government places are <b>public</b> agencies; companies are <b>commercial</b>.</p></details>
+</div>
+
+<div class="card"><h2>Words to recycle</h2><p class="muted">Use each one in your homework and in our next lesson.</p>
+<p><i>move house · freezing · could do with · tiny · a rough neighbourhood · surrounded by · move out / move in with / move away · be fit / keep fit · put up the rent · knock down a wall · put in central heating · a basement · keep clean and tidy · share the cost · a shared bathroom · a lively / quiet neighbourhood · downtown · public and commercial places · storage space · a storage room · assertive · come across as · ghosting · orbiting · get married · selfish · treat myself</i></p></div>
+
+<div class="card"><h2>This week</h2><ol>
+<li><b>could do with:</b> write five sentences about your life: three with a noun (<i>I could do with a holiday</i>) and two with <b>-ing</b> (<i>I could do with going to bed earlier</i>).</li>
+<li><b>Phrasal verbs:</b> say three sentences about your flat or a friend’s flat with <i>move out, move in with, put up the rent</i> or <i>knock down</i>.</li>
+<li><b>Speak:</b> a one-minute voice message: would you prefer a tiny flat in a lively neighbourhood or a big house in the countryside, and why?</li></ol>
+<p class="muted">Your homework for this lesson will come in a separate message from your teacher.</p></div>
+<div class="card"><h2>Next lesson</h2><p>We’ll agree on the day and time in our chat. In the lesson: <b>1)</b> <i>could do with</i> and the phrasal verbs from today in your own stories; <b>2)</b> the comparisons from 1B: <i>much bigger, a bit closer, not nearly enough</i>; <b>3)</b> as always, the small words <i>be, to, of</i>.</p></div>
+<footer>Valentyna Hordiienko · Middle Learning Architect</footer></div>
+<script>requestAnimationFrame(()=>setTimeout(()=>document.querySelectorAll('[data-w]').forEach(e=>e.style.width=e.dataset.w+'%'),120))</script></body></html>
